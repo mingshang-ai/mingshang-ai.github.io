@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>名尚AI出海前线 — 跨境网络、线路实测与海外AI工具笔记</title>
+  <meta name="description" content="名尚AI出海前线的个人公开笔记：整理海外AI工作流、跨境网络线路选型（CN2 GIA / CMI / 东京 / 伦敦）与常用工具实操指南。">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/app.js"></script>
+</head>
+<body data-title-zh="名尚AI出海前线 — 跨境网络与海外AI工具笔记" data-title-en="Mingshang AI Global Frontline — Cross-Border Connectivity & AI Workflow Notes">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 18V6l8 7 8-7v12"/>
+            <path d="M4 18h16"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-lang="zh">名尚AI出海前线</span>
+          <span class="brand-name" data-lang="en">Mingshang AI Global Frontline</span>
+          <span class="brand-sub" data-lang="zh">跨境效率工具 · 线路与AI实操笔记</span>
+          <span class="brand-sub" data-lang="en">Cross-Border Connectivity &amp; AI Workflow Notes</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="site-nav" data-site-nav aria-label="Primary">
+          <a href="./index.html" class="active">
+            <span data-lang="zh">首页</span>
+            <span data-lang="en">Home</span>
+          </a>
+          <a href="./articles/justmysocks-guide.html">
+            <span data-lang="zh">Just My Socks 指南</span>
+            <span data-lang="en">Just My Socks Guide</span>
+          </a>
+          <a href="./articles/network-routes-explained.html">
+            <span data-lang="zh">线路科普</span>
+            <span data-lang="en">Routes Guide</span>
+          </a>
+          <a href="./articles/overseas-ai-workflow.html">
+            <span data-lang="zh">AI出海清单</span>
+            <span data-lang="en">AI Workflow</span>
+          </a>
+          <a href="./about.html">
+            <span data-lang="zh">关于名尚</span>
+            <span data-lang="en">About</span>
+          </a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-eyebrow">
+        <span class="hero-dot" aria-hidden="true"></span>
+        <span data-lang="zh">名尚 · 独立公开技术与出海笔记</span>
+        <span data-lang="en">Mingshang · Independent Field Notes &amp; Tool Guides</span>
+      </div>
+
+      <h1 data-lang="zh">把跨境网络、海外AI工具与日常效率配置，整理成清晰可复用的指南。</h1>
+      <h1 data-lang="en">Practical notes on cross-border network routing, cloud tools, and global AI workflows.</h1>
+
+      <p class="hero-desc" data-lang="zh">
+        这里是「名尚AI出海前线」的静态公开博客。所有文章聚焦真实工作场景：国际骨干线路差异、Just My Socks 套餐对比、海外 AI 办公环境搭建与避坑记录，帮助创作者和开发者少走弯路。
+      </p>
+      <p class="hero-desc" data-lang="en">
+        Welcome to Mingshang AI Global Frontline. This independent publication documents cross-border connectivity routes, Just My Socks plan comparisons, and practical checklists for creators and developers working with global AI tools.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="./articles/justmysocks-guide.html">
+          <span data-lang="zh">阅读核心指南：Just My Socks 套餐与选型</span>
+          <span data-lang="en">Read Featured Guide: Just My Socks Plans</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="btn btn-secondary" href="#articles">
+          <span data-lang="zh">浏览全部文章</span>
+          <span data-lang="en">Browse All Articles</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="disclosure-bar">
+      <span data-lang="zh"><strong>独立博客与推广说明：</strong>本站为名尚个人运营的独立内容站点，与 Just My Socks（IT7 Networks）无官方隶属关系。部分指南中包含联盟推广链接，通过链接选购不会增加你的任何费用，同时支持本站持续更新。</span>
+      <span data-lang="en"><strong>Independent Site &amp; Affiliate Disclosure:</strong> This blog is independently published by Mingshang and is not an official website of Just My Socks or IT7 Networks. Some outbound links are affiliate links that help support our guides at no extra cost to you.</span>
+    </div>
+
+    <section class="section-block" aria-labelledby="featured-heading">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="featured-heading">
+            <span data-lang="zh">置顶推荐</span>
+            <span data-lang="en">Featured Guide</span>
+          </h2>
+          <p class="section-sub">
+            <span data-lang="zh">首次搭建海外办公与 AI 协作网络环境，建议先看这篇完整对比</span>
+            <span data-lang="en">Start here for a structured breakdown of routes, bandwidth tiers, and setup tips</span>
+          </p>
+        </div>
+      </div>
+
+      <article class="featured-card">
+        <div>
+          <div class="meta-row">
+            <span class="tag" data-lang="zh">线路与工具</span>
+            <span class="tag" data-lang="en">Connectivity</span>
+            <span data-lang="zh">更新于 2026-12</span>
+            <span data-lang="en">Updated Dec 2026</span>
+            <span data-lang="zh">约 7 分钟阅读</span>
+            <span data-lang="en">7 min read</span>
+          </div>
+
+          <h2>
+            <a href="./articles/justmysocks-guide.html">
+              <span data-lang="zh">Just My Socks 套餐对比、线路选择与上手配置指南（LA / 东京 / 伦敦 / 香港）</span>
+              <span data-lang="en">Just My Socks Plan Comparison, Routing &amp; Setup Guide (LA, Tokyo, London &amp; HK)</span>
+            </a>
+          </h2>
+
+          <p data-lang="zh">
+            系统梳理洛杉矶 CN2 GIA、伦敦、香港 CMI 及日本东京等主力方案的流量、带宽上限与设备数差异，并整理优惠码使用、7 天退款政策以及日常排查思路，帮你按需选到合适的一档。
+          </p>
+          <p data-lang="en">
+            A clear comparison of Los Angeles CN2 GIA, London, Hong Kong CMI/Premium, and Tokyo tiers—covering data caps, port speeds, device limits, checkout coupon tips, and key policies before subscribing.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./articles/justmysocks-guide.html">
+              <span data-lang="zh">查看完整文章</span>
+              <span data-lang="en">Read Full Guide</span>
+            </a>
+            <a class="btn btn-secondary" href="https://justmysocks.net/members/aff.php?aff=40795" target="_blank" rel="noopener sponsored">
+              <span data-lang="zh">访问 Just My Socks 官网 ↗</span>
+              <span data-lang="en">Visit Just My Socks ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="featured-highlights">
+          <h3 data-lang="zh">本文核心要点</h3>
+          <h3 data-lang="en">What You Will Learn</h3>
+          <ul class="check-list">
+            <li data-lang="zh">LA 500 与 LA 1000 哪个更适合单人与多设备日常办公</li>
+            <li data-lang="en">How LA 500 vs. LA 1000 fits solo users vs. multi-device teams</li>
+            <li data-lang="zh">中国移动用户选购 HK CMI 专享线路前必须确认的限制</li>
+            <li data-lang="en">Key carrier constraints to check before choosing HK CMI plans</li>
+            <li data-lang="zh">周期折扣与官方续费优惠码的正确核验方式</li>
+            <li data-lang="en">How billing cycles and recurring checkout codes work</li>
+            <li data-lang="zh">IP 自动更换机制与常规故障排查 checklist</li>
+            <li data-lang="en">Automatic IP replacement and basic connection troubleshooting</li>
+          </ul>
+        </aside>
+      </article>
+    </section>
+
+    <section class="section-block" id="articles" aria-labelledby="articles-heading">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="articles-heading">
+            <span data-lang="zh">最新笔记</span>
+            <span data-lang="en">Latest Articles</span>
+          </h2>
+          <p class="section-sub">
+            <span data-lang="zh">按主题筛选已发布的公开文章</span>
+            <span data-lang="en">Filter published guides by topic</span>
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Article categories">
+          <button type="button" class="filter-tab active" data-filter="all">
+            <span data-lang="zh">全部</span>
+            <span data-lang="en">All</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="connectivity">
+            <span data-lang="zh">线路与工具</span>
+            <span data-lang="en">Connectivity</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="networking">
+            <span data-lang="zh">网络基础</span>
+            <span data-lang="en">Networking</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="workflow">
+            <span data-lang="zh">AI 出海工作流</span>
+            <span data-lang="en">AI Workflows</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="articles-grid">
+        <article class="article-card" data-category="connectivity">
+          <div>
+            <div class="meta-row">
+              <span class="tag" data-lang="zh">线路与工具</span>
+              <span class="tag" data-lang="en">Connectivity</span>
+              <span>2026-12-28</span>
+            </div>
+            <h3>
+              <a href="./articles/justmysocks-guide.html">
+                <span data-lang="zh">Just My Socks 套餐对比、线路选择与上手配置指南</span>
+                <span data-lang="en">Just My Socks Plans, Route Comparison &amp; Setup Guide</span>
+              </a>
+            </h3>
+            <p data-lang="zh">
+              全面拆解洛杉矶 CN2 GIA、伦敦、香港与东京机房的参数、价格区间、适合人群以及订阅与售后注意事项。
+            </p>
+            <p data-lang="en">
+              A structured look at LA CN2 GIA, London, Hong Kong, and Tokyo tiers, including port speeds, device limits, and onboarding steps.
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="./articles/justmysocks-guide.html">
+              <span data-lang="zh">阅读全文 →</span>
+              <span data-lang="en">Read article →</span>
+            </a>
+            <span style="color: var(--ink-muted); font-weight: 500;">7 min</span>
+          </div>
+        </article>
+
+        <article class="article-card" data-category="networking">
+          <div>
+            <div class="meta-row">
+              <span class="tag tag-blue" data-lang="zh">网络基础</span>
+              <span class="tag tag-blue" data-lang="en">Networking</span>
+              <span>2026-12-24</span>
+            </div>
+            <h3>
+              <a href="./articles/network-routes-explained.html">
+                <span data-lang="zh">一文看懂 CN2 GIA、AS9929 与 CMI：出海业务怎么选线路？</span>
+                <span data-lang="en">CN2 GIA, AS9929 &amp; CMI Explained: Choosing Cross-Border Routes</span>
+              </a>
+            </h3>
+            <p data-lang="zh">
+              为什么同样是海外节点，晚高峰延迟和丢包率差别这么大？用通俗图表讲清国际骨干路由与运营商匹配逻辑。
+            </p>
+            <p data-lang="en">
+              Why do latency and packet loss vary dramatically during peak hours? A plain-English breakdown of major international carrier routes.
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="./articles/network-routes-explained.html">
+              <span data-lang="zh">阅读全文 →</span>
+              <span data-lang="en">Read article →</span>
+            </a>
+            <span style="color: var(--ink-muted); font-weight: 500;">6 min</span>
+          </div>
+        </article>
+
+        <article class="article-card" data-category="workflow">
+          <div>
+            <div class="meta-row">
+              <span class="tag" data-lang="zh">AI 出海工作流</span>
+              <span class="tag" data-lang="en">AI Workflows</span>
+              <span>2026-12-20</span>
+            </div>
+            <h3>
+              <a href="./articles/overseas-ai-workflow.html">
+                <span data-lang="zh">AI 出海日常效率清单：网络环境、账号隔离与多模型协作</span>
+                <span data-lang="en">Global AI Productivity Checklist: Connectivity, Profiles &amp; Tooling</span>
+              </a>
+            </h3>
+            <p data-lang="zh">
+              从稳定的云端连接、浏览器多环境隔离到提示词模板与文档沉淀，总结一套适合个人和小团队的出海日常工作习惯。
+            </p>
+            <p data-lang="en">
+              How solo builders and lean teams organize reliable network access, browser profile hygiene, prompt libraries, and overseas tool billing.
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="./articles/overseas-ai-workflow.html">
+              <span data-lang="zh">阅读全文 →</span>
+              <span data-lang="en">Read article →</span>
+            </a>
+            <span style="color: var(--ink-muted); font-weight: 500;">5 min</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="principles-heading">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" id="principles-heading">
+            <span data-lang="zh">名尚的内容原则</span>
+            <span data-lang="en">Editorial Principles</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="principles-grid">
+        <div class="principle-box">
+          <div class="principle-num">01 / CLARITY</div>
+          <h3 data-lang="zh">参数核验，拒绝夸大</h3>
+          <h3 data-lang="en">Verified Specs, No Hype</h3>
+          <p data-lang="zh">套餐流量、端口带宽与限制条件均对照官方公开信息整理，明确标注适用场景与边界，不做过度承诺。</p>
+          <p data-lang="en">Plans, port speeds, and carrier limits are documented directly from public specifications with clear caveats and trade-offs.</p>
+        </div>
+
+        <div class="principle-box">
+          <div class="principle-num">02 / TRANSPARENCY</div>
+          <h3 data-lang="zh">独立中立，公开披露</h3>
+          <h3 data-lang="en">Independent &amp; Transparent</h3>
+          <p data-lang="zh">本站为独立个人技术笔记，不代表任何服务商官方立场；凡含联盟返佣的外链均清晰注明。</p>
+          <p data-lang="en">This site operates independently from service vendors, and any affiliate links are clearly disclosed to readers.</p>
+        </div>
+
+        <div class="principle-box">
+          <div class="principle-num">03 / UTILITY</div>
+          <h3 data-lang="zh">面向实操，持续更新</h3>
+          <h3 data-lang="en">Actionable &amp; Maintained</h3>
+          <p data-lang="zh">围绕 AI 出海与海外开发协作的高频痛点沉淀教程，随套餐与工具变化定期修订，保持内容可读可用。</p>
+          <p data-lang="en">Guides focus on day-to-day workflows for global creators and developers, updated periodically as plans and tools evolve.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>
+            <span data-lang="zh">名尚AI出海前线</span>
+            <span data-lang="en">Mingshang AI Global Frontline</span>
+          </strong>
+          <p data-lang="zh">
+            专注分享海外 AI 效率工具、跨境网络线路科普与出海实操笔记。本站为独立个人博客，部分外部工具链接包含推广参数，不影响你的实际价格。
+          </p>
+          <p data-lang="en">
+            Independent notes on global AI productivity tools, cross-border routing, and practical workflows. Some outbound links contain affiliate referral parameters at no extra cost to you.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="./index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <a href="./articles/justmysocks-guide.html"><span data-lang="zh">Just My Socks 指南</span><span data-lang="en">Just My Socks Guide</span></a>
+          <a href="./articles/network-routes-explained.html"><span data-lang="zh">线路科普</span><span data-lang="en">Routes Guide</span></a>
+          <a href="./articles/overseas-ai-workflow.html"><span data-lang="zh">AI 出海清单</span><span data-lang="en">AI Workflow</span></a>
+          <a href="./about.html"><span data-lang="zh">关于与声明</span><span data-lang="en">About &amp; Disclosure</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 <span data-lang="zh">名尚AI出海前线</span><span data-lang="en">Mingshang AI Global Frontline</span></span>
+        <span>
+          <span data-lang="zh">托管于 GitHub Pages · 纯静态开源结构</span>
+          <span data-lang="en">Hosted on GitHub Pages · Pure Static Site</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>一文看懂 CN2 GIA、AS9929 与 CMI：出海业务怎么选线路？ — 名尚AI出海前线</title>
+  <meta name="description" content="用通俗语言拆解 163、CN2 GT、CN2 GIA、AS9929 与 CMI 等国际骨干线路的区别，帮助出海创作者与开发者选对网络方案。">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/app.js"></script>
+</head>
+<body data-title-zh="一文看懂 CN2 GIA、AS9929 与 CMI 线路 — 名尚AI出海前线" data-title-en="CN2 GIA, AS9929 &amp; CMI Routes Explained — Mingshang AI Global Frontline">
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 18V6l8 7 8-7v12"/>
+            <path d="M4 18h16"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-lang="zh">名尚AI出海前线</span>
+          <span class="brand-name" data-lang="en">Mingshang AI Global Frontline</span>
+          <span class="brand-sub" data-lang="zh">跨境效率工具 · 线路与AI实操笔记</span>
+          <span class="brand-sub" data-lang="en">Cross-Border Connectivity &amp; AI Workflow Notes</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="site-nav" data-site-nav aria-label="Primary">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <a href="./justmysocks-guide.html"><span data-lang="zh">Just My Socks 指南</span><span data-lang="en">Just My Socks Guide</span></a>
+          <a href="./network-routes-explained.html" class="active"><span data-lang="zh">线路科普</span><span data-lang="en">Routes Guide</span></a>
+          <a href="./overseas-ai-workflow.html"><span data-lang="zh">AI出海清单</span><span data-lang="en">AI Workflow</span></a>
+          <a href="../about.html"><span data-lang="zh">关于名尚</span><span data-lang="en">About</span></a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="article-layout">
+      <article class="prose">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <span>/</span>
+          <span data-lang="zh">网络基础</span>
+          <span data-lang="en">Networking</span>
+        </nav>
+
+        <header class="article-header">
+          <div class="meta-row">
+            <span class="tag tag-blue" data-lang="zh">网络基础</span>
+            <span class="tag tag-blue" data-lang="en">Networking</span>
+            <span data-lang="zh">作者：名尚</span>
+            <span data-lang="en">By Mingshang</span>
+            <span data-lang="zh">更新于 2026-12-24</span>
+            <span data-lang="en">Updated Dec 24, 2026</span>
+          </div>
+
+          <h1 data-lang="zh">一文看懂 CN2 GIA、AS9929 与 CMI：出海业务怎么选线路？</h1>
+          <h1 data-lang="en">CN2 GIA, AS9929 &amp; CMI Explained: How to Choose Cross-Border Routes</h1>
+
+          <p class="article-lead" data-lang="zh">
+            很多人在挑选海外服务器或托管线路时，只盯着“物理距离近不近”或“带宽标了几个 G”，结果到了晚上 8 点到 11 点依然卡顿。真正决定跨境连接质量的，其实是数据包走的国际骨干路由。
+          </p>
+          <p class="article-lead" data-lang="en">
+            When picking overseas cloud servers or managed routes, headline bandwidth alone rarely tells the full story. What determines evening stability and responsiveness is the underlying international carrier backbone.
+          </p>
+        </header>
+
+        <h2 id="why-peak-hours">
+          <span data-lang="zh">一、为什么晚高峰特别容易卡？</span>
+          <span data-lang="en">1. Why Do Evening Peak Hours Slow Down?</span>
+        </h2>
+
+        <p data-lang="zh">
+          把跨境网络想象成跨海高速公路：普通民用线路（如电信 163 骨干网、联通 4837 普通回程）承载了海量的常规流量。白天车少时，普通公路和高速收费通道跑起来差不多；但一到晚高峰（20:00–23:30），普通出口容易拥堵、丢包率上升，哪怕你的本地千兆宽带很足，访问海外 AI 接口或云端控制台也会明显变慢。
+        </p>
+        <p data-lang="en">
+          Think of international routing like highway lanes. Standard consumer routes carry the vast majority of everyday traffic. During off-peak hours they perform fine, but between 8:00 PM and 11:30 PM congestion causes latency spikes and packet loss—even if your local fiber connection is gigabit-class.
+        </p>
+
+        <h2 id="compare">
+          <span data-lang="zh">二、常见国际优化线路横向对比</span>
+          <span data-lang="en">2. Comparing Major Optimized Routes</span>
+        </h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span data-lang="zh">线路名称</span><span data-lang="en">Route</span></th>
+                <th><span data-lang="zh">所属体系</span><span data-lang="en">Carrier Network</span></th>
+                <th><span data-lang="zh">典型表现</span><span data-lang="en">Typical Behavior</span></th>
+                <th><span data-lang="zh">适合人群</span><span data-lang="en">Best Fit</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>CN2 GIA (AS4809)</strong></td>
+                <td><span data-lang="zh">中国电信高端国际专线</span><span data-lang="en">China Telecom Premium</span></td>
+                <td><span data-lang="zh">全程独立高速路由，晚高峰丢包低、抖动小，三网兼容性都不错</span><span data-lang="en">Dedicated priority backbone with low peak-hour loss and broad ISP compatibility</span></td>
+                <td><span data-lang="zh">追求省心稳定的电信及三网办公用户</span><span data-lang="en">Users prioritizing evening stability across ISPs</span></td>
+              </tr>
+              <tr>
+                <td><strong>AS9929 (CUII)</strong></td>
+                <td><span data-lang="zh">中国联通高端国际网</span><span data-lang="en">China Unicom Premium</span></td>
+                <td><span data-lang="zh">负载轻、延迟稳定，定位类似联通版的 CN2 GIA</span><span data-lang="en">Lighter load and consistent latency; Unicom's premium tier</span></td>
+                <td><span data-lang="zh">联通宽带用户、欧洲/美西商务连接</span><span data-lang="en">China Unicom broadband and EU/US-West workflows</span></td>
+              </tr>
+              <tr>
+                <td><strong>CMI / CMIN2</strong></td>
+                <td><span data-lang="zh">中国移动国际出口</span><span data-lang="en">China Mobile International</span></td>
+                <td><span data-lang="zh">亚太与香港方向性价比较高，CMIN2 为新一代高端路由</span><span data-lang="en">Strong value across Asia-Pacific &amp; HK; CMIN2 adds premium QoS</span></td>
+                <td><span data-lang="zh">中国移动宽带及手机流量重度用户</span><span data-lang="en">China Mobile fiber &amp; mobile users</span></td>
+              </tr>
+              <tr>
+                <td><strong>普通 163 / 4837</strong></td>
+                <td><span data-lang="zh">普通民用国际骨干</span><span data-lang="en">Standard Consumer Backbone</span></td>
+                <td><span data-lang="zh">价格最低，但晚高峰拥堵概率高，稳定性波动明显</span><span data-lang="en">Lowest cost, but susceptible to evening congestion</span></td>
+                <td><span data-lang="zh">低频、非实时或纯离线测试需求</span><span data-lang="en">Low-frequency, non-interactive workloads</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="three-metrics">
+          <span data-lang="zh">三、评估线路好不好，重点看 3 个指标</span>
+          <span data-lang="en">3. Three Practical Metrics to Check</span>
+        </h2>
+
+        <ol>
+          <li data-lang="zh"><strong>晚高峰丢包率（Packet Loss）</strong>：比单纯看 Ping 毫秒数更关键。160ms 零丢包的美国 CN2 GIA，实际打开网页和运行 AI 对话的流畅度，往往远胜于 60ms 但丢包 15% 的拥堵近距离节点。</li>
+          <li data-lang="en"><strong>Peak-hour packet loss:</strong> Far more important than raw ping alone. A steady 160 ms US CN2 GIA route with near-zero packet loss feels noticeably smoother than a 60 ms nearby node dropping 15% of packets.</li>
+          <li data-lang="zh"><strong>回程路由（Return Path）</strong>：用户下载网页、接收 AI 流式输出主要依赖“从海外机房回到国内”的方向，因此要关注服务商是否明确提供<strong>回程优化</strong>。</li>
+          <li data-lang="en"><strong>Return routing:</strong> Browsing and streaming AI responses are download-heavy, so verify that the return path back to your ISP uses the optimized backbone.</li>
+          <li data-lang="zh"><strong>出口地区与目标业务匹配</strong>：如果日常使用集中在北美托管的 AI 平台、GitHub 或 SaaS 工具，美西（洛杉矶）往往是综合成本和兼容性最均衡的选择。</li>
+          <li data-lang="en"><strong>Egress region alignment:</strong> If most of your tools live on US cloud infrastructure (AI studios, GitHub, SaaS dashboards), US West (Los Angeles) hits the sweet spot of cost and compatibility.</li>
+        </ol>
+
+        <div class="callout">
+          <div class="callout-title" data-lang="zh">想省去自己折腾路由测试？</div>
+          <div class="callout-title" data-lang="en">Prefer Managed Optimized Routing?</div>
+          <p data-lang="zh">
+            如果你不想自己租服务器调优、反复测回程，可以直接看名尚整理的《<a href="./justmysocks-guide.html">Just My Socks 套餐对比与配置指南</a>》，了解洛杉矶 CN2 GIA 和香港 CMI 等开箱即用方案的具体差异。
+          </p>
+          <p data-lang="en">
+            If you would rather skip manual VPS setup and routing maintenance, check our <a href="./justmysocks-guide.html">Just My Socks Plan Comparison &amp; Setup Guide</a> covering managed LA CN2 GIA and HK CMI tiers.
+          </p>
+        </div>
+
+        <section class="related-box">
+          <h2>
+            <span data-lang="zh">延伸阅读</span>
+            <span data-lang="en">Related Guides</span>
+          </h2>
+          <div class="related-grid">
+            <a class="related-link" href="./justmysocks-guide.html">
+              <span data-lang="zh">线路与工具</span>
+              <span data-lang="en">Connectivity</span>
+              <strong data-lang="zh">Just My Socks 套餐对比、线路选择与上手配置指南</strong>
+              <strong data-lang="en">Just My Socks Plans, Route Comparison &amp; Setup Guide</strong>
+            </a>
+            <a class="related-link" href="./overseas-ai-workflow.html">
+              <span data-lang="zh">AI 出海工作流</span>
+              <span data-lang="en">AI Workflows</span>
+              <strong data-lang="zh">AI 出海日常效率清单：网络环境、账号隔离与多模型协作</strong>
+              <strong data-lang="en">Global AI Productivity Checklist: Connectivity, Profiles &amp; Tooling</strong>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="toc-sidebar" aria-label="Table of contents">
+        <div class="toc-title">
+          <span data-lang="zh">本文目录</span>
+          <span data-lang="en">On This Page</span>
+        </div>
+        <ul class="toc-list">
+          <li><a href="#why-peak-hours"><span data-lang="zh">一、晚高峰卡顿原因</span><span data-lang="en">1. Peak Congestion</span></a></li>
+          <li><a href="#compare"><span data-lang="zh">二、主流线路对比</span><span data-lang="en">2. Route Comparison</span></a></li>
+          <li><a href="#three-metrics"><span data-lang="zh">三、核心评估指标</span><span data-lang="en">3. Key Metrics</span></a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>
+            <span data-lang="zh">名尚AI出海前线</span>
+            <span data-lang="en">Mingshang AI Global Frontline</span>
+          </strong>
+          <p data-lang="zh">独立个人公开笔记，聚焦海外 AI 协作工具与跨境网络基础设施科普。</p>
+          <p data-lang="en">Independent public field notes on global AI tooling and cross-border network infrastructure.</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <a href="./justmysocks-guide.html"><span data-lang="zh">Just My Socks 指南</span><span data-lang="en">Just My Socks Guide</span></a>
+          <a href="./overseas-ai-workflow.html"><span data-lang="zh">AI 出海清单</span><span data-lang="en">AI Workflow</span></a>
+          <a href="../about.html"><span data-lang="zh">关于与声明</span><span data-lang="en">About &amp; Disclosure</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <span data-lang="zh">名尚AI出海前线</span><span data-lang="en">Mingshang AI Global Frontline</span></span>
+        <span><span data-lang="zh">托管于 GitHub Pages</span><span data-lang="en">Hosted on GitHub Pages</span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
