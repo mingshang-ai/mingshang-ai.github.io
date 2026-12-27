@@ -67,6 +67,7 @@ img,
 svg {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 /* Reading progress bar */
@@ -246,6 +247,7 @@ svg {
 
 .hero-visual img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
   border-radius: 11px;
@@ -558,6 +560,7 @@ svg {
 
 .card-thumb img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   transition: transform 0.28s ease;
@@ -579,6 +582,7 @@ svg {
 
 .article-cover img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border-radius: 8px;
