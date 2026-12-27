@@ -151,63 +151,9 @@
         </div>
 
         <h2 id="steps">
-          <span data-lang="zh">二、手把手 5 步完成下单与核验优惠码</span>
-          <span data-lang="en">2. Five-Step Checkout &amp; Promo Verification</span>
+          <span data-lang="zh">二、手把手 5 步真实页面截图流程（红框标注）</span>
+          <span data-lang="en">2. Five-Step Annotated Checkout Walkthrough</span>
         </h2>
-
-        <figure class="diagram-figure">
-          <div class="diagram-header">
-            <span>
-              <span data-lang="zh">结账页关键填写位置示意图（Review &amp; Checkout）</span>
-              <span data-lang="en">Checkout Schematic: Billing Cycle &amp; Promo Code Box</span>
-            </span>
-            <span class="diagram-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-          </div>
-          <div class="diagram-body">
-            <div class="mock-checkout-grid">
-              <div class="mock-panel">
-                <div class="mock-label" data-lang="zh">① 计费周期与优惠码输入框</div>
-                <div class="mock-label" data-lang="en">1. Billing Cycle &amp; Promo Input</div>
-                <div class="mock-field">
-                  <span data-lang="zh">套餐：Just My Socks LA 500</span>
-                  <span data-lang="en">Plan: Just My Socks LA 500</span>
-                  <span class="badge-pick">Annually / Monthly</span>
-                </div>
-                <div class="mock-promo-row">
-                  <div class="mock-promo-input">JMS9272283</div>
-                  <div class="mock-promo-btn">Validate Code</div>
-                </div>
-                <div class="mock-ok-note">
-                  <span data-lang="zh">✓ 核验通过：5.2% 循环优惠已应用（以结账页实时显示为准）</span>
-                  <span data-lang="en">✓ Promo Accepted: 5.2% Recurring Discount Applied (verify live total)</span>
-                </div>
-              </div>
-              <div class="mock-panel">
-                <div class="mock-label" data-lang="zh">② 费用汇总参考（Order Summary）</div>
-                <div class="mock-label" data-lang="en">2. Order Summary (Reference)</div>
-                <div class="mock-summary-row">
-                  <span data-lang="zh">年付基础价</span>
-                  <span data-lang="en">Annual Subtotal</span>
-                  <span>$58.88</span>
-                </div>
-                <div class="mock-summary-row">
-                  <span data-lang="zh">优惠码减免 (5.2%)</span>
-                  <span data-lang="en">Promo Discount (5.2%)</span>
-                  <span style="color: var(--teal); font-weight: 600;">-$3.06</span>
-                </div>
-                <div class="mock-summary-total">
-                  <span data-lang="zh">参考应付总额</span>
-                  <span data-lang="en">Est. Total Due</span>
-                  <strong>~$55.82</strong>
-                </div>
-              </div>
-            </div>
-          </div>
-          <figcaption class="diagram-caption">
-            <span data-lang="zh">图示为结账页核心区块结构参考，实际按钮布局与金额以 Just My Socks 官方实时结账页为准。</span>
-            <span data-lang="en">Schematic layout for reference only; verify exact fields and live checkout totals directly on Just My Socks.</span>
-          </figcaption>
-        </figure>
 
         <div class="step-grid">
           <div class="step-card">
@@ -216,11 +162,18 @@
               <h3 data-lang="zh">进入官网选择套餐并点 Order Now</h3>
               <h3 data-lang="en">Choose Your Plan &amp; Click Order Now</h3>
               <p data-lang="zh">
-                进入 Just My Socks 门户后，在顶部或首页点 <code>Services → Order New Services</code>。个人日常和 AI 办公优先选 <strong>LA 500</strong>，多设备或小团队选 <strong>LA 1000</strong>（如果页面显示英文，右上角语言菜单通常可切换中文界面）。
+                进入 Just My Socks 门户后，在顶部或首页点 <code>Store / Order New Services</code>。个人日常和 AI 办公优先选 <strong>LA 500</strong>（多设备可选右侧 LA 1000），点对应蓝色按钮 <strong>Order Now</strong>；页面右上角可随时切换中文界面。
               </p>
               <p data-lang="en">
-                Inside the portal, go to <code>Services → Order New Services</code>. Pick <strong>LA 500</strong> for solo daily workflows or <strong>LA 1000</strong> for unlimited concurrent devices.
+                Inside the portal, pick <strong>LA 500</strong> for solo daily workflows (or LA 1000 for unlimited concurrent devices) and click <strong>Order Now</strong>. You can switch languages from the top-right dropdown.
               </p>
+              <figure class="shot-figure">
+                <img src="../assets/images/flow-01-plans.jpg" alt="Just My Socks 套餐选择页面实拍标注：LA 500 与 Order Now 位置" loading="lazy" width="1024" height="640">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 1：在套餐列表页定位 LA 500，点击 Order Now 进入周期配置；右上角可切换中文。</span>
+                  <span data-lang="en">Fig. 1: Locate LA 500 on the storefront and click Order Now.</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
 
@@ -230,53 +183,88 @@
               <h3 data-lang="zh">选择计费周期（Choose Billing Cycle）</h3>
               <h3 data-lang="en">Select Your Billing Cycle</h3>
               <p data-lang="zh">
-                在下拉菜单里选 <code>Monthly</code>（月付，推荐新手首次体验）或 <code>Annually</code>（年付更划算），确认右侧汇总栏无误后点击 <strong>Continue</strong>。
+                在下拉菜单里选 <code>Monthly</code>（月付，推荐新手首次体验）或 <code>Annually</code>（年付约省 2 个月费用），确认右侧汇总栏无误后点击蓝色按钮 <strong>Continue</strong>。
               </p>
               <p data-lang="en">
                 Select <code>Monthly</code> (recommended for testing your local ISP first) or <code>Annually</code> for maximum savings, then click <strong>Continue</strong>.
               </p>
+              <figure class="shot-figure">
+                <img src="../assets/images/flow-02-cycle.jpg" alt="Just My Socks 计费周期选择页面实拍标注：Monthly/Annually 与 Continue 按钮" loading="lazy" width="1024" height="640">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 2：下拉切换月付/年付周期，确认后点击右侧 Continue 进入购物车。</span>
+                  <span data-lang="en">Fig. 2: Pick Monthly or Annually from the Billing Cycle dropdown, then click Continue.</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
 
           <div class="step-card">
             <div class="step-num">03</div>
             <div class="step-body">
-              <h3 data-lang="zh">粘贴优惠码并点击 Validate Code</h3>
-              <h3 data-lang="en">Apply Promo Code &amp; Click Validate Code</h3>
+              <h3 data-lang="zh">粘贴优惠码 JMS9272283 并点击 Validate Code 核验</h3>
+              <h3 data-lang="en">Apply Promo Code JMS9272283 &amp; Click Validate Code</h3>
               <p data-lang="zh">
-                来到购物车核对页（Review &amp; Checkout），在左侧 <strong>Apply Promo Code</strong> 输入框粘贴 <code>JMS9272283</code>，点击旁边的 <strong>Validate Code</strong>。页面出现绿色成功提示且总价立减后，再点击 <strong>Checkout</strong>。
+                来到购物车核对页（Review &amp; Checkout），在下方 <strong>Apply Promo Code</strong> 输入框粘贴 <code>JMS9272283</code>，点击 <strong>Validate Code</strong>。看到顶部绿色提示且右侧总额立减（如年付 <code>$58.88 → $55.82</code>）后，再点击绿色按钮 <strong>Checkout</strong>。
               </p>
               <p data-lang="en">
-                On the Review &amp; Checkout page, paste <code>JMS9272283</code> into the <strong>Apply Promo Code</strong> box and click <strong>Validate Code</strong>. Confirm the discounted total before clicking <strong>Checkout</strong>.
+                On Review &amp; Checkout, paste <code>JMS9272283</code> into <strong>Apply Promo Code</strong> and click <strong>Validate Code</strong>. Once the green confirmation appears and the summary reflects the 5.2% recurring discount, click <strong>Checkout</strong>.
               </p>
+              <figure class="shot-figure">
+                <img src="../assets/images/flow-03-promo-input.jpg" alt="Just My Socks 优惠码输入框实拍标注：粘贴 JMS9272283 并点 Validate Code" loading="lazy" width="1024" height="640">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 3A：在 Apply Promo Code 输入框粘贴 JMS9272283，点击 Validate Code 核验。</span>
+                  <span data-lang="en">Fig. 3A: Paste JMS9272283 into the promo code field and click Validate Code.</span>
+                </figcaption>
+              </figure>
+              <figure class="shot-figure">
+                <img src="../assets/images/flow-04-promo-applied.jpg" alt="Just My Socks 优惠码生效核验实拍标注：原价 $58.88 折后 $55.82 与 Checkout 按钮" loading="lazy" width="1024" height="640">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 3B：绿色提示出现、右侧总额由 $58.88 立减为 $55.82 后，点击绿色 Checkout 进入结账。</span>
+                  <span data-lang="en">Fig. 3B: Confirm the green banner and discounted total ($55.82 USD), then click Checkout.</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
 
           <div class="step-card">
             <div class="step-num">04</div>
             <div class="step-body">
-              <h3 data-lang="zh">填写账号信息（真实邮箱 + 拼音/英文地址）</h3>
+              <h3 data-lang="zh">填写账号信息（真实邮箱 + 国家 + 登录密码）</h3>
               <h3 data-lang="en">Complete Account Registration Details</h3>
               <p data-lang="zh">
-                新用户需填写姓名、邮箱、所在国家（如实选实际所在地）和密码。务必填<strong>能正常收信的常用邮箱</strong>，后续账单、节点更新通知和工单都靠它接收；密码建议单独设置不要和邮箱密码相同。
+                新用户需填写常用邮箱、如实选择所在国家/地区，并设置独立登录密码（老用户可直接点右上角 <code>Already Registered?</code> 登录）。务必填<strong>能正常收信的真实邮箱</strong>，后续账单、节点通知和工单都靠它接收。
               </p>
               <p data-lang="en">
-                Enter your name, an active email you check regularly, your actual country/region, and a strong unique password. Keep this inbox accessible for billing notices and support tickets.
+                Enter an active email you check regularly, select your actual country/region, and set a strong unique password (existing users can click <code>Already Registered?</code>).
               </p>
+              <figure class="shot-figure">
+                <img src="../assets/images/flow-05-register.jpg" alt="Just My Socks 注册表单实拍标注：邮箱、国家/地区与密码填写位置" loading="lazy" width="1024" height="640">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 4：依次填好真实邮箱、所在国家/地区及账号密码。</span>
+                  <span data-lang="en">Fig. 4: Fill in your active email address, country/region, and account password.</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
 
           <div class="step-card">
             <div class="step-num">05</div>
             <div class="step-body">
-              <h3 data-lang="zh">选择支付方式并完成激活</h3>
+              <h3 data-lang="zh">选择支付方式（支付宝 / PayPal / 银联）并完成激活</h3>
               <h3 data-lang="en">Select Payment Method &amp; Complete Order</h3>
               <p data-lang="zh">
-                勾选同意服务条款（Terms of Service），选好付款方式后点 <strong>Complete Order</strong> 跳转完成付款。付款成功后系统一般 1–2 分钟内自动开通，直接在客户后台 <code>Services → My Services</code> 就能看到你的服务。
+                往下滚动到 Payment Details 区域，勾选 <strong>Alipay（支付宝）/ PayPal / Unionpay（银联）</strong> 任一方式，勾选同意服务条款并输入图形验证码，最后点击 <strong>Complete Order</strong> 跳转付款。付款成功后一般 1–2 分钟内自动开通。
               </p>
               <p data-lang="en">
-                Agree to the Terms of Service, select your preferred payment gateway, and click <strong>Complete Order</strong>. Activation typically completes within 1–2 minutes under <code>Services → My Services</code>.
+                Scroll down to Payment Details, select <strong>Alipay, PayPal, or Unionpay</strong>, agree to the Terms of Service, complete the verification characters, and click <strong>Complete Order</strong>. Activation typically completes within 1–2 minutes.
               </p>
+              <figure class="shot-figure">
+                <img src="../assets/images/flow-06-payment.jpg" alt="Just My Socks 支付方式与确认下单实拍标注：Alipay/PayPal/银联与 Complete Order" loading="lazy" width="1024" height="640">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 5：选择支付方式、勾选同意条款并输入验证码，点 Complete Order 完成付款。</span>
+                  <span data-lang="en">Fig. 5: Choose Alipay, PayPal, or Unionpay, accept the terms, and click Complete Order.</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
         </div>
