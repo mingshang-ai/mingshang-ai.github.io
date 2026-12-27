@@ -83,6 +83,10 @@
           </p>
         </header>
 
+        <figure class="article-cover">
+          <img src="../assets/images/cover-routes.jpg" alt="Abstract high-speed network backbone routing illustration" width="1200" height="675">
+        </figure>
+
         <h2 id="why-peak-hours">
           <span data-lang="zh">一、为什么晚高峰特别容易卡？</span>
           <span data-lang="en">1. Why Do Evening Peak Hours Slow Down?</span>
@@ -94,6 +98,65 @@
         <p data-lang="en">
           Think of international routing like highway lanes. Standard consumer routes carry the vast majority of everyday traffic. During off-peak hours they perform fine, but between 8:00 PM and 11:30 PM congestion causes latency spikes and packet loss—even if your local fiber connection is gigabit-class.
         </p>
+
+        <figure class="diagram-figure">
+          <div class="diagram-header">
+            <span>
+              <span data-lang="zh">晚高峰路由原理对比图（20:00–23:30）</span>
+              <span data-lang="en">Peak-Hour Routing Comparison (20:00–23:30)</span>
+            </span>
+            <span class="diagram-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+          </div>
+          <div class="diagram-body">
+            <div class="route-lanes">
+              <div class="lane-card">
+                <div class="lane-head">
+                  <span class="lane-title" data-lang="zh">普通民用骨干网（163 / 普通 4837）</span>
+                  <span class="lane-title" data-lang="en">Standard Consumer Backbone (163 / Standard 4837)</span>
+                  <span class="badge-pick badge-warn" data-lang="zh">晚高峰易拥堵丢包</span>
+                  <span class="badge-pick badge-warn" data-lang="en">Peak Congestion Risk</span>
+                </div>
+                <div class="lane-track">
+                  <span class="lane-hop" data-lang="zh">本地宽带</span>
+                  <span class="lane-hop" data-lang="en">Local ISP</span>
+                  <span class="lane-line" aria-hidden="true"></span>
+                  <span class="lane-hop" data-lang="zh">拥堵国际公共出口</span>
+                  <span class="lane-hop" data-lang="en">Congested Public Gateway</span>
+                  <span class="lane-line" aria-hidden="true"></span>
+                  <span class="lane-hop" data-lang="zh">海外机房</span>
+                  <span class="lane-hop" data-lang="en">Overseas Node</span>
+                </div>
+                <div class="lane-note" data-lang="zh">海量民用流量共用通道，晚高峰易出现抖动、重传和网页卡顿。</div>
+                <div class="lane-note" data-lang="en">Shared with heavy consumer traffic; prone to evening jitter and retries.</div>
+              </div>
+
+              <div class="lane-card is-fast">
+                <div class="lane-head">
+                  <span class="lane-title" data-lang="zh">优质优化骨干（CN2 GIA / AS9929 / CMI）</span>
+                  <span class="lane-title" data-lang="en">Optimized Backbone (CN2 GIA / AS9929 / CMI)</span>
+                  <span class="badge-pick badge-teal" data-lang="zh">低丢包 · 晚高峰稳定</span>
+                  <span class="badge-pick badge-teal" data-lang="en">Low Loss · Steady Peak</span>
+                </div>
+                <div class="lane-track">
+                  <span class="lane-hop" data-lang="zh">本地宽带</span>
+                  <span class="lane-hop" data-lang="en">Local ISP</span>
+                  <span class="lane-line is-smooth" aria-hidden="true"></span>
+                  <span class="lane-hop" data-lang="zh">独立优先国际通道</span>
+                  <span class="lane-hop" data-lang="en">Priority Carrier Lane</span>
+                  <span class="lane-line is-smooth" aria-hidden="true"></span>
+                  <span class="lane-hop" data-lang="zh">海外机房</span>
+                  <span class="lane-hop" data-lang="en">Overseas Node</span>
+                </div>
+                <div class="lane-note" data-lang="zh">独立承载与回程优化，丢包率低，适合海外 AI 对话、云控制台和实时开发。</div>
+                <div class="lane-note" data-lang="en">Dedicated priority transport with optimized return routing for smooth AI and dev sessions.</div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="diagram-caption">
+            <span data-lang="zh">示意图仅用于通俗解释国际骨干负载差异，实际表现以当地运营商实测为准。</span>
+            <span data-lang="en">Simplified diagram illustrating backbone load differences; real-world performance varies by local ISP.</span>
+          </figcaption>
+        </figure>
 
         <h2 id="compare">
           <span data-lang="zh">二、常见国际优化线路横向对比</span>

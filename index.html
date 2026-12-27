@@ -67,36 +67,49 @@
 
   <main class="container">
     <section class="hero">
-      <div class="hero-eyebrow">
-        <span class="hero-dot" aria-hidden="true"></span>
-        <span data-lang="zh">名尚 · 独立公开技术与出海笔记</span>
-        <span data-lang="en">Mingshang · Independent Field Notes &amp; Tool Guides</span>
-      </div>
+      <div class="hero-grid">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span data-lang="zh">名尚 · 独立公开技术与出海笔记</span>
+            <span data-lang="en">Mingshang · Independent Field Notes &amp; Tool Guides</span>
+          </div>
 
-      <h1 data-lang="zh">跨境网络选型、下单避坑与海外 AI 办公配置，一站理清。</h1>
-      <h1 data-lang="en">Cross-border routing comparisons, checkout walkthroughs, and global AI workflow guides.</h1>
+          <h1 data-lang="zh">跨境网络选型、下单避坑与海外 AI 办公配置，一站理清。</h1>
+          <h1 data-lang="en">Cross-border routing comparisons, checkout walkthroughs, and global AI workflow guides.</h1>
 
-      <p class="hero-desc" data-lang="zh">
-        「名尚AI出海前线」专注整理真实可用的跨境基础设施笔记：从 Just My Socks 套餐对比、优惠码核验、付款到客户端配置排查，帮你走通完整上手闭环。
-      </p>
-      <p class="hero-desc" data-lang="en">
-        Mingshang AI Global Frontline documents practical cross-border infrastructure workflows—covering Just My Socks plan comparisons, promo code steps, client onboarding, and carrier routing fundamentals.
-      </p>
+          <p class="hero-desc" data-lang="zh">
+            「名尚AI出海前线」专注整理真实可用的跨境基础设施笔记：从 Just My Socks 套餐对比、优惠码核验、付款到客户端配置排查，帮你走通完整上手闭环。
+          </p>
+          <p class="hero-desc" data-lang="en">
+            Mingshang AI Global Frontline documents practical cross-border infrastructure workflows—covering Just My Socks plan comparisons, promo code steps, client onboarding, and carrier routing fundamentals.
+          </p>
 
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#quick-plans">
-          <span data-lang="zh">查看热门套餐速查表</span>
-          <span data-lang="en">Jump to Plan Comparison</span>
-          <span aria-hidden="true">↓</span>
-        </a>
-        <a class="btn btn-secondary" href="./articles/justmysocks-checkout-coupon.html">
-          <span data-lang="zh">新手下单与优惠码教程</span>
-          <span data-lang="en">Checkout &amp; Promo Guide</span>
-        </a>
-        <a class="btn btn-secondary" href="./articles/client-setup-guide.html">
-          <span data-lang="zh">购买后客户端配置</span>
-          <span data-lang="en">Client Setup Guide</span>
-        </a>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#quick-plans">
+              <span data-lang="zh">查看热门套餐速查表</span>
+              <span data-lang="en">Jump to Plan Comparison</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn-secondary" href="./articles/justmysocks-checkout-coupon.html">
+              <span data-lang="zh">新手下单与优惠码教程</span>
+              <span data-lang="en">Checkout &amp; Promo Guide</span>
+            </a>
+            <a class="btn btn-secondary" href="./articles/client-setup-guide.html">
+              <span data-lang="zh">购买后客户端配置</span>
+              <span data-lang="en">Client Setup Guide</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-visual" style="margin: 0;">
+          <img src="./assets/images/hero-workflow.jpg" alt="Mingshang AI Global Frontline cross-border workflow and connectivity illustration" width="1200" height="675">
+          <figcaption class="hero-visual-caption">
+            <span data-lang="zh">选型 · 下单 · 配置 · 线路科普</span>
+            <span data-lang="en">Plans · Checkout · Setup · Routes</span>
+            <span>ZH / EN</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -349,6 +362,9 @@
       <div class="articles-grid">
         <article class="article-card" data-category="buying">
           <div>
+            <a class="card-thumb" href="./articles/justmysocks-guide.html">
+              <img src="./assets/images/cover-plans.jpg" alt="Just My Socks server tiers and routing comparison cover" loading="lazy" width="1200" height="675">
+            </a>
             <div class="meta-row">
               <span class="tag" data-lang="zh">选购与下单</span>
               <span class="tag" data-lang="en">Buying</span>
@@ -378,6 +394,9 @@
 
         <article class="article-card" data-category="buying">
           <div>
+            <a class="card-thumb" href="./articles/justmysocks-checkout-coupon.html">
+              <img src="./assets/images/cover-checkout.jpg" alt="Just My Socks checkout and promo code walkthrough cover" loading="lazy" width="1200" height="675">
+            </a>
             <div class="meta-row">
               <span class="tag" data-lang="zh">选购与下单</span>
               <span class="tag" data-lang="en">Buying</span>
@@ -407,6 +426,9 @@
 
         <article class="article-card" data-category="setup">
           <div>
+            <a class="card-thumb" href="./articles/client-setup-guide.html">
+              <img src="./assets/images/cover-setup.jpg" alt="Multi-device client setup and troubleshooting guide cover" loading="lazy" width="1200" height="675">
+            </a>
             <div class="meta-row">
               <span class="tag tag-blue" data-lang="zh">配置与排查</span>
               <span class="tag tag-blue" data-lang="en">Setup</span>
@@ -436,6 +458,9 @@
 
         <article class="article-card" data-category="networking">
           <div>
+            <a class="card-thumb" href="./articles/network-routes-explained.html">
+              <img src="./assets/images/cover-routes.jpg" alt="CN2 GIA, AS9929 and CMI backbone routes topology cover" loading="lazy" width="1200" height="675">
+            </a>
             <div class="meta-row">
               <span class="tag tag-blue" data-lang="zh">网络基础</span>
               <span class="tag tag-blue" data-lang="en">Networking</span>
@@ -465,6 +490,9 @@
 
         <article class="article-card" data-category="networking">
           <div>
+            <a class="card-thumb" href="./articles/overseas-ai-workflow.html">
+              <img src="./assets/images/hero-workflow.jpg" alt="Global AI productivity workflow checklist cover" loading="lazy" width="1200" height="675">
+            </a>
             <div class="meta-row">
               <span class="tag" data-lang="zh">AI 出海工作流</span>
               <span class="tag" data-lang="en">AI Workflows</span>
