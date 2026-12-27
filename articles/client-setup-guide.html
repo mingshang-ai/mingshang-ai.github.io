@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>购买后怎么用？Just My Socks 后台参数获取、客户端导入与故障排查 — 名尚AI出海前线</title>
+  <meta name="description" content="Just My Socks 付款激活后的完整上手教程：去哪复制订阅链接、桌面端与手机端导入思路、s1~s5 线路挑选及 5 个高频问题排查。">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/app.js"></script>
+</head>
+<body data-title-zh="Just My Socks 购买后客户端配置与排查指南 — 名尚AI出海前线" data-title-en="Just My Socks Client Setup &amp; Troubleshooting Guide — Mingshang AI Global Frontline">
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 18V6l8 7 8-7v12"/>
+            <path d="M4 18h16"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-lang="zh">名尚AI出海前线</span>
+          <span class="brand-name" data-lang="en">Mingshang AI Global Frontline</span>
+          <span class="brand-sub" data-lang="zh">跨境效率工具 · 线路与AI实操笔记</span>
+          <span class="brand-sub" data-lang="en">Cross-Border Connectivity &amp; AI Workflow Notes</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="site-nav" data-site-nav aria-label="Primary">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <a href="./justmysocks-guide.html"><span data-lang="zh">套餐指南</span><span data-lang="en">Plans</span></a>
+          <a href="./justmysocks-checkout-coupon.html"><span data-lang="zh">下单优惠</span><span data-lang="en">Checkout</span></a>
+          <a href="./client-setup-guide.html" class="active"><span data-lang="zh">配置教程</span><span data-lang="en">Setup</span></a>
+          <a href="../about.html"><span data-lang="zh">关于名尚</span><span data-lang="en">About</span></a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="article-layout">
+      <article class="prose">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <span>/</span>
+          <span data-lang="zh">配置与排查</span>
+          <span data-lang="en">Setup</span>
+        </nav>
+
+        <header class="article-header">
+          <div class="meta-row">
+            <span class="tag tag-blue" data-lang="zh">配置与排查</span>
+            <span class="tag tag-blue" data-lang="en">Setup</span>
+            <span data-lang="zh">作者：名尚</span>
+            <span data-lang="en">By Mingshang</span>
+            <span data-lang="zh">更新于 2026-12-28</span>
+            <span data-lang="en">Updated Dec 28, 2026</span>
+          </div>
+
+          <h1 data-lang="zh">购买后怎么用？后台参数获取、客户端导入与故障排查指南</h1>
+          <h1 data-lang="en">After Purchase: Portal Credentials, Client Setup &amp; Troubleshooting</h1>
+
+          <p class="article-lead" data-lang="zh">
+            Just My Socks 本身不提供独立傻瓜式 App，而是提供标准的代理协议参数与一键订阅地址。只要按下面 4 步导入常用客户端，Windows、macOS 和手机几分钟就能配好，以后自动同步更新。
+          </p>
+          <p class="article-lead" data-lang="en">
+            Just My Socks provides standard proxy endpoints and subscription URLs rather than a proprietary desktop app. Follow these four steps to import your subscription cleanly across Windows, macOS, and mobile devices.
+          </p>
+        </header>
+
+        <h2 id="find-credentials">
+          <span data-lang="zh">一、付款后在哪里找订阅链接与节点参数？</span>
+          <span data-lang="en">1. Where to Find Your Subscription Link &amp; Credentials</span>
+        </h2>
+
+        <div class="step-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3 data-lang="zh">登录 Just My Socks 客户中心</h3>
+              <h3 data-lang="en">Sign In to the Client Portal</h3>
+              <p data-lang="zh">
+                用刚注册的邮箱和密码登录官网后台，点击顶部菜单 <code>Services → My Services</code>，点击状态为 <code>Active</code>（已激活）的那一行套餐进入详情页。
+              </p>
+              <p data-lang="en">
+                Log in with your registered email, open <code>Services → My Services</code>, and click your <code>Active</code> plan to view its management dashboard.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3 data-lang="zh">优先复制「订阅链接（Subscription Link）」</h3>
+              <h3 data-lang="en">Copy the Subscription Link (Recommended)</h3>
+              <p data-lang="zh">
+                在详情页里你会看到两类信息：一是单条手动参数（服务器域名、端口、密码、协议），二是 <strong>Subscription（一键订阅地址）</strong>。强烈建议直接复制<strong>订阅地址</strong>导入——以后官方自动更换节点 IP 时，你在客户端里点一下“更新订阅”就能同步，不用一条条手填。
+              </p>
+              <p data-lang="en">
+                The page lists individual server parameters alongside a <strong>Subscription URL</strong>. Use the subscription URL whenever possible—if an endpoint rotates automatically later, a single subscription refresh keeps your client updated.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3 data-lang="zh">导入标准客户端并拉取节点</h3>
+              <h3 data-lang="en">Import Into Your Preferred Client</h3>
+              <p data-lang="zh">
+                打开你常用的开源/标准跨平台代理客户端（支持通用订阅格式），在「订阅设置 / Profiles / 订阅管理」里粘贴刚刚复制的订阅地址，保存并点击「更新订阅」，列表中就会自动出现 <code>s1</code>~<code>s5</code> 等多条线路。
+              </p>
+              <p data-lang="en">
+                Paste the subscription URL into your preferred standard cross-platform proxy client under Subscriptions/Profiles, save, and refresh to load the <code>s1</code>–<code>s5</code> server list automatically.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h3 data-lang="zh">测速选线并开启代理模式</h3>
+              <h3 data-lang="en">Benchmark Endpoints &amp; Enable Routing</h3>
+              <p data-lang="zh">
+                选中延迟最低、晚高峰最稳的一条线路，开启客户端的规则分流模式（日常建议用智能规则分流，国内常用网站直连、海外开发与 AI 平台走优化线路），即可开始正常使用。
+              </p>
+              <p data-lang="en">
+                Run a quick latency test across the servers, pin the steadiest route for your local ISP, and enable rule-based routing so local sites stay direct while overseas AI tools route through your server.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="pick-node">
+          <span data-lang="zh">二、LA 套餐里的 s1~s5 节点怎么挑？</span>
+          <span data-lang="en">2. How to Pick Among s1–s5 Servers (LA Plans)</span>
+        </h2>
+
+        <p data-lang="zh">
+          以最热门的洛杉矶（LA）系列为例，后台通常会同时给出 <code>s1</code> 到 <code>s5</code>（有时包含更多）多条不同骨干路由的线路：
+        </p>
+        <p data-lang="en">
+          Los Angeles plans typically bundle multiple endpoints (<code>s1</code> through <code>s5</code>) backed by different upstream routes:
+        </p>
+
+        <ul>
+          <li data-lang="zh"><strong>优先看标注 CN2 GIA 的节点</strong>：对电信、联通和三网晚高峰普遍最稳，抖动小，是日常写代码、开海外 AI 网页对话的首选。</li>
+          <li data-lang="en"><strong>Start with CN2 GIA endpoints:</strong> Typically deliver the most consistent evening performance across China Telecom, Unicom, and general broadband.</li>
+          <li data-lang="zh"><strong>按晚高峰实测决定</strong>：不同省市宽带差异很大，建议在晚上 21:00 左右对所有节点测一次延迟和网页打开流畅度，把最好用的 1–2 条固定为常用，其余留作备用。</li>
+          <li data-lang="en"><strong>Benchmark at peak hours:</strong> Regional ISP routing varies—test all endpoints around 9:00 PM local time and keep the top 1–2 as primary with the rest as fallback.</li>
+          <li data-lang="zh"><strong>尽量使用域名而非硬写 IP</strong>：后台提供的服务器地址（如 <code>cXXsX.jamjams.net</code> 形式）指向动态解析，官方自动换 IP 时用域名或订阅能无缝衔接。</li>
+          <li data-lang="en"><strong>Keep hostnames instead of hardcoded IPs:</strong> Official domain endpoints update seamlessly when automated IP rotation runs.</li>
+        </ul>
+
+        <h2 id="troubleshooting">
+          <span data-lang="zh">三、5 个高频故障快速排查清单</span>
+          <span data-lang="en">3. Five Quick Troubleshooting Checks</span>
+        </h2>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span data-lang="zh">1. 导入成功但网页打不开？先查系统时间</span>
+              <span data-lang="en">1. Imported cleanly but pages won't load? Check system clock</span>
+            </summary>
+            <p data-lang="zh">
+              加密协议（尤其是 VMess/TLS 类协议）对本地设备时间精度要求很高，偏差超过 60–90 秒就会握手失败。请先在电脑或手机设置里打开「自动同步网络时间」。
+            </p>
+            <p data-lang="en">
+              Encrypted protocols (especially VMess/TLS) require accurate system clocks; drift beyond ~60–90 seconds causes handshake failures. Enable automatic network time sync on your OS first.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="zh">2. 某一条节点突然断连怎么办？</span>
+              <span data-lang="en">2. What if one endpoint suddenly stops responding?</span>
+            </summary>
+            <p data-lang="zh">
+              先切换到同套餐里的另一条节点（例如从 <code>s3</code> 切到 <code>s4</code>），同时在客户端里点一次「更新订阅」同步最新配置。如果所有节点都异常，再去官网后台查看流量是否已用完或查看维护通知。
+            </p>
+            <p data-lang="en">
+              Switch to another endpoint in the same plan (e.g. from <code>s3</code> to <code>s4</code>) and refresh your subscription. If every node fails simultaneously, check your remaining monthly traffic quota in the portal.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="zh">3. Windows 电脑连接了但浏览器没走代理？</span>
+              <span data-lang="en">3. Connected on Windows but browser traffic isn't routed?</span>
+            </summary>
+            <p data-lang="zh">
+              检查两处：一是客户端里的「开启系统代理（System Proxy）」开关是否已打开；二是 Chrome/Edge 是否装了其它代理类插件抢占了浏览器代理接管权（如有冲突，先把冲突插件设为“使用系统代理”或暂时禁用）。
+            </p>
+            <p data-lang="en">
+              Verify that "System Proxy" is enabled inside your client and confirm no conflicting browser proxy extensions are overriding system settings.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="zh">4. 超过设备数量限制会怎样？</span>
+              <span data-lang="en">4. What happens if I exceed the device limit?</span>
+            </summary>
+            <p data-lang="zh">
+              LA 500 限制同时在线 5 台设备，超出后可能出现连接不稳定或被断开。多终端或小团队建议直接选不限设备数的 LA 1000，并切勿把自己的订阅链接公开分享给他人。
+            </p>
+            <p data-lang="en">
+              Plans like LA 500 cap simultaneous devices at 5, and exceeding the limit can trigger disconnects. Keep your subscription URL strictly private, or choose LA 1000 for unlimited devices.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="zh">5. 还没买套餐，想先看哪档最适合自己？</span>
+              <span data-lang="en">5. Haven't subscribed yet and unsure which plan fits?</span>
+            </summary>
+            <p data-lang="zh">
+              可以回到《<a href="./justmysocks-guide.html">Just My Socks 套餐对比指南</a>》看完整参数，或直接查看《<a href="./justmysocks-checkout-coupon.html">下单与优惠码 JMS9272283 使用详解</a>》。
+            </p>
+            <p data-lang="en">
+              Review our <a href="./justmysocks-guide.html">Plan Comparison Guide</a> or follow our <a href="./justmysocks-checkout-coupon.html">Checkout &amp; Promo Code Walkthrough</a>.
+            </p>
+          </details>
+        </div>
+
+        <div class="cta-box">
+          <h3 data-lang="zh">准备好体验免维护优化线路了吗？</h3>
+          <h3 data-lang="en">Ready to Get Started?</h3>
+          <p data-lang="zh">
+            新手建议从 LA 500 月付起步，结账别忘核验循环优惠码 <code>JMS9272283</code>。
+          </p>
+          <p data-lang="en">
+            Start with LA 500 monthly to test your local ISP, and remember to validate promo code <code>JMS9272283</code> at checkout.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+              <span data-lang="zh">前往 Just My Socks 官网 ↗</span>
+              <span data-lang="en">Visit Just My Socks Portal ↗</span>
+            </a>
+            <button type="button" class="coupon-pill" data-copy-text="JMS9272283">
+              <span data-lang="zh">复制优惠码：JMS9272283</span>
+              <span data-lang="en">Copy Code: JMS9272283</span>
+            </button>
+            <span class="coupon-feedback" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <section class="related-box">
+          <h2>
+            <span data-lang="zh">延伸阅读</span>
+            <span data-lang="en">Related Reading</span>
+          </h2>
+          <div class="related-grid">
+            <a class="related-link" href="./network-routes-explained.html">
+              <span data-lang="zh">网络基础</span>
+              <span data-lang="en">Networking</span>
+              <strong data-lang="zh">一文看懂 CN2 GIA、AS9929 与 CMI：出海业务怎么选线路？</strong>
+              <strong data-lang="en">CN2 GIA, AS9929 &amp; CMI Explained: Choosing Cross-Border Routes</strong>
+            </a>
+            <a class="related-link" href="./overseas-ai-workflow.html">
+              <span data-lang="zh">AI 出海工作流</span>
+              <span data-lang="en">AI Workflows</span>
+              <strong data-lang="zh">AI 出海日常效率清单：网络环境、账号隔离与多模型协作</strong>
+              <strong data-lang="en">Global AI Productivity Checklist: Connectivity, Profiles &amp; Tooling</strong>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="toc-sidebar" aria-label="Table of contents">
+        <div class="toc-title">
+          <span data-lang="zh">本文目录</span>
+          <span data-lang="en">On This Page</span>
+        </div>
+        <ul class="toc-list">
+          <li><a href="#find-credentials"><span data-lang="zh">一、获取订阅与导入</span><span data-lang="en">1. Credentials &amp; Import</span></a></li>
+          <li><a href="#pick-node"><span data-lang="zh">二、s1~s5 线路挑选</span><span data-lang="en">2. Choosing Nodes</span></a></li>
+          <li><a href="#troubleshooting"><span data-lang="zh">三、5 项故障排查</span><span data-lang="en">3. Troubleshooting</span></a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>
+            <span data-lang="zh">名尚AI出海前线</span>
+            <span data-lang="en">Mingshang AI Global Frontline</span>
+          </strong>
+          <p data-lang="zh">独立个人公开笔记，聚焦海外 AI 协作工具与跨境网络基础设施科普。</p>
+          <p data-lang="en">Independent public field notes on global AI tooling and cross-border network infrastructure.</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <a href="./justmysocks-guide.html"><span data-lang="zh">套餐指南</span><span data-lang="en">Plans</span></a>
+          <a href="./justmysocks-checkout-coupon.html"><span data-lang="zh">下单优惠</span><span data-lang="en">Checkout</span></a>
+          <a href="../about.html"><span data-lang="zh">关于与声明</span><span data-lang="en">About &amp; Disclosure</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <span data-lang="zh">名尚AI出海前线</span><span data-lang="en">Mingshang AI Global Frontline</span></span>
+        <span><span data-lang="zh">托管于 GitHub Pages</span><span data-lang="en">Hosted on GitHub Pages</span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -32,9 +32,9 @@
       <div class="nav-right">
         <nav class="site-nav" data-site-nav aria-label="Primary">
           <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
-          <a href="./justmysocks-guide.html" class="active"><span data-lang="zh">Just My Socks 指南</span><span data-lang="en">Just My Socks Guide</span></a>
-          <a href="./network-routes-explained.html"><span data-lang="zh">线路科普</span><span data-lang="en">Routes Guide</span></a>
-          <a href="./overseas-ai-workflow.html"><span data-lang="zh">AI出海清单</span><span data-lang="en">AI Workflow</span></a>
+          <a href="./justmysocks-guide.html" class="active"><span data-lang="zh">套餐指南</span><span data-lang="en">Plans</span></a>
+          <a href="./justmysocks-checkout-coupon.html"><span data-lang="zh">下单优惠</span><span data-lang="en">Checkout</span></a>
+          <a href="./client-setup-guide.html"><span data-lang="zh">配置教程</span><span data-lang="en">Setup</span></a>
           <a href="../about.html"><span data-lang="zh">关于名尚</span><span data-lang="en">About</span></a>
         </nav>
 
@@ -58,14 +58,14 @@
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
           <span>/</span>
-          <span data-lang="zh">线路与工具</span>
-          <span data-lang="en">Connectivity</span>
+          <span data-lang="zh">选购与下单</span>
+          <span data-lang="en">Buying</span>
         </nav>
 
         <header class="article-header">
           <div class="meta-row">
-            <span class="tag" data-lang="zh">线路与工具</span>
-            <span class="tag" data-lang="en">Connectivity</span>
+            <span class="tag" data-lang="zh">选购与下单</span>
+            <span class="tag" data-lang="en">Buying</span>
             <span data-lang="zh">作者：名尚</span>
             <span data-lang="en">By Mingshang</span>
             <span data-lang="zh">更新于 2026-12-28</span>
@@ -109,6 +109,17 @@
           <li data-lang="en"><strong>Optimized backbone routing:</strong> Flagship Los Angeles tiers use CN2 GIA optimized routes for steadier evening throughput.</li>
         </ul>
 
+        <div class="callout">
+          <div class="callout-title" data-lang="zh">客观定位说明（避免被误导）</div>
+          <div class="callout-title" data-lang="en">Technical Clarification (Data-Center vs. Residential IP)</div>
+          <p data-lang="zh">
+            市面上部分文章会把 Just My Socks 笼统称为“静态住宅 IP”，但严格来说它属于<strong>搬瓦工机房托管的数据中心优化线路</strong>，优势在于 CN2 GIA / CMI 高质量国际带宽与免维护，而不是家庭宽带住宅 IP。日常用于海外 AI 平台、文档检索、GitHub 与常规办公非常省心；如果你的特定业务强制要求 ISP 家庭住宅 IP，请另行按需评估。
+          </p>
+          <p data-lang="en">
+            Some third-party blogs loosely describe Just My Socks as a "static residential IP" service, which is inaccurate—it is a <strong>managed data-center proxy service</strong> backed by optimized CN2 GIA and CMI routing. It excels at smooth global AI work, development, and daily research; if a specialized workflow strictly requires a consumer ISP residential IP, evaluate dedicated residential providers separately.
+          </p>
+        </div>
+
         <h2 id="plans">
           <span data-lang="zh">二、主力套餐参数对比（参考）</span>
           <span data-lang="en">2. Plan Comparison Overview</span>
@@ -127,68 +138,115 @@
               <tr>
                 <th><span data-lang="zh">套餐名称</span><span data-lang="en">Plan</span></th>
                 <th><span data-lang="zh">机房与线路</span><span data-lang="en">Region &amp; Route</span></th>
-                <th><span data-lang="zh">月流量</span><span data-lang="en">Monthly Data</span></th>
-                <th><span data-lang="zh">峰值带宽</span><span data-lang="en">Port Speed</span></th>
-                <th><span data-lang="zh">同时设备数</span><span data-lang="en">Devices</span></th>
+                <th><span data-lang="zh">月流量 / 带宽</span><span data-lang="en">Data / Speed</span></th>
+                <th><span data-lang="zh">设备数</span><span data-lang="en">Devices</span></th>
                 <th><span data-lang="zh">参考月费</span><span data-lang="en">Ref. Price</span></th>
+                <th><span data-lang="zh">直达官网</span><span data-lang="en">Link</span></th>
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <td><strong>LA 500</strong></td>
+              <tr class="row-featured">
+                <td>
+                  <strong>LA 500</strong>
+                  <span class="badge-pick" data-lang="zh">新手首选</span>
+                  <span class="badge-pick" data-lang="en">Best Starter</span>
+                </td>
                 <td><span data-lang="zh">美国洛杉矶 · CN2 GIA</span><span data-lang="en">Los Angeles · CN2 GIA</span></td>
-                <td>500 GB</td>
-                <td>2.5 Gbps</td>
+                <td>500 GB / 2.5 Gbps</td>
                 <td><span data-lang="zh">5 台</span><span data-lang="en">5</span></td>
-                <td>$5.88 / mo</td>
+                <td><strong>$5.88</strong> / mo</td>
+                <td>
+                  <a class="btn btn-primary btn-sm" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+                    <span data-lang="zh">去选购 ↗</span>
+                    <span data-lang="en">Order ↗</span>
+                  </a>
+                </td>
               </tr>
-              <tr>
-                <td><strong>LA 1000</strong></td>
+              <tr class="row-featured">
+                <td>
+                  <strong>LA 1000</strong>
+                  <span class="badge-pick badge-teal" data-lang="zh">多设备推荐</span>
+                  <span class="badge-pick badge-teal" data-lang="en">Best Value</span>
+                </td>
                 <td><span data-lang="zh">美国洛杉矶 · CN2 GIA</span><span data-lang="en">Los Angeles · CN2 GIA</span></td>
-                <td>1 TB</td>
-                <td>5 Gbps</td>
+                <td>1 TB / 5 Gbps</td>
                 <td><span data-lang="zh">不限</span><span data-lang="en">Unlimited</span></td>
-                <td>$9.88 / mo</td>
+                <td><strong>$9.88</strong> / mo</td>
+                <td>
+                  <a class="btn btn-primary btn-sm" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+                    <span data-lang="zh">去选购 ↗</span>
+                    <span data-lang="en">Order ↗</span>
+                  </a>
+                </td>
               </tr>
               <tr>
                 <td><strong>LA 5000</strong></td>
                 <td><span data-lang="zh">美国洛杉矶 · CN2 GIA</span><span data-lang="en">Los Angeles · CN2 GIA</span></td>
-                <td>5 TB</td>
-                <td>5 Gbps</td>
+                <td>5 TB / 5 Gbps</td>
                 <td><span data-lang="zh">不限</span><span data-lang="en">Unlimited</span></td>
                 <td>$48.99 / mo</td>
+                <td>
+                  <a class="btn btn-secondary btn-sm" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+                    <span data-lang="zh">查看 ↗</span>
+                    <span data-lang="en">View ↗</span>
+                  </a>
+                </td>
               </tr>
               <tr>
                 <td><strong>London 500</strong></td>
                 <td><span data-lang="zh">英国伦敦 · 欧洲出口</span><span data-lang="en">London · Europe Egress</span></td>
-                <td>500 GB</td>
-                <td>2.5 Gbps</td>
+                <td>500 GB / 2.5 Gbps</td>
                 <td><span data-lang="zh">5 台</span><span data-lang="en">5</span></td>
                 <td>$6.80 / mo</td>
+                <td>
+                  <a class="btn btn-secondary btn-sm" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+                    <span data-lang="zh">查看 ↗</span>
+                    <span data-lang="en">View ↗</span>
+                  </a>
+                </td>
               </tr>
               <tr>
-                <td><strong>HK CMI 500</strong></td>
+                <td>
+                  <strong>HK CMI 500</strong>
+                  <span class="badge-pick badge-warn" data-lang="zh">仅限移动</span>
+                  <span class="badge-pick badge-warn" data-lang="en">CM Only</span>
+                </td>
                 <td><span data-lang="zh">香港 · 仅中国移动 CMI</span><span data-lang="en">Hong Kong · China Mobile Only</span></td>
-                <td>500 GB</td>
-                <td>2.5 Gbps</td>
+                <td>500 GB / 2.5 Gbps</td>
                 <td><span data-lang="zh">5 台</span><span data-lang="en">5</span></td>
                 <td>$8.99 / mo</td>
+                <td>
+                  <a class="btn btn-secondary btn-sm" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+                    <span data-lang="zh">查看 ↗</span>
+                    <span data-lang="en">View ↗</span>
+                  </a>
+                </td>
               </tr>
               <tr>
                 <td><strong>HK Premium 100</strong></td>
                 <td><span data-lang="zh">香港 · 三网优化直连</span><span data-lang="en">Hong Kong · Tri-Carrier</span></td>
-                <td>100 GB</td>
-                <td>100 Mbps</td>
+                <td>100 GB / 100 Mbps</td>
                 <td><span data-lang="zh">3 台</span><span data-lang="en">3</span></td>
                 <td>$34.99 / mo</td>
+                <td>
+                  <a class="btn btn-secondary btn-sm" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+                    <span data-lang="zh">查看 ↗</span>
+                    <span data-lang="en">View ↗</span>
+                  </a>
+                </td>
               </tr>
               <tr>
                 <td><strong>Tokyo 100</strong></td>
                 <td><span data-lang="zh">日本东京 · 亚太低延迟</span><span data-lang="en">Tokyo · Low-Latency Asia</span></td>
-                <td>100 GB</td>
-                <td>100 Mbps</td>
+                <td>100 GB / 100 Mbps</td>
                 <td><span data-lang="zh">3 台</span><span data-lang="en">3</span></td>
                 <td>$29.99 / mo</td>
+                <td>
+                  <a class="btn btn-secondary btn-sm" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+                    <span data-lang="zh">查看 ↗</span>
+                    <span data-lang="en">View ↗</span>
+                  </a>
+                </td>
               </tr>
             </tbody>
           </table>
@@ -225,10 +283,10 @@
           <h3 data-lang="zh">查看最新套餐与实时价格</h3>
           <h3 data-lang="en">Check Live Plans &amp; Checkout Availability</h3>
           <p data-lang="zh">
-            前往 Just My Socks 官方门户查看当前有货方案。结账时可在优惠码输入框核验常用循环折扣码，并可按月付、半年付或年付灵活选择周期（首次建议先月付体验）。
+            前往 Just My Socks 官方门户查看当前有货方案。结账时可在优惠码输入框核验常用循环折扣码，详细下单和付款步骤可看 <a href="./justmysocks-checkout-coupon.html">《下单与优惠码使用详解》</a>。
           </p>
           <p data-lang="en">
-            Visit the Just My Socks portal to view live inventory and billing options. Monthly billing is recommended for your first cycle before considering semi-annual or annual commitments.
+            Visit the Just My Socks portal to view live inventory and billing options. For exact checkout fields and promo verification, see our <a href="./justmysocks-checkout-coupon.html">Checkout &amp; Promo Code Walkthrough</a>.
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
@@ -244,19 +302,15 @@
         </div>
 
         <h2 id="setup">
-          <span data-lang="zh">四、购买与上手配置流程</span>
-          <span data-lang="en">4. Step-by-Step Onboarding Workflow</span>
+          <span data-lang="zh">四、购买与上手流程速览</span>
+          <span data-lang="en">4. Onboarding Workflow at a Glance</span>
         </h2>
 
         <ol>
-          <li data-lang="zh"><strong>选择方案与计费周期</strong>：进入官网后挑选对应区域（新手优先 LA 500），先选月付测试当地宽带晚高峰体验。</li>
-          <li data-lang="en"><strong>Pick a plan &amp; billing cycle:</strong> Choose your target region (LA 500 for most users) and start with monthly billing to verify local network performance.</li>
-          <li data-lang="zh"><strong>填写真实有效邮箱完成注册</strong>：该邮箱用于接收账单、节点维护通知与工单回复，建议设置强密码并开启二次验证。</li>
-          <li data-lang="en"><strong>Register with a reliable email:</strong> Use an inbox you check regularly for invoices, maintenance notices, and support ticket replies.</li>
-          <li data-lang="zh"><strong>进入客户后台获取配置</strong>：付款激活后，在 <code>Services → My Services</code> 中点击对应套餐，即可看到各条线路地址、端口、加密参数与订阅链接。</li>
-          <li data-lang="en"><strong>Retrieve credentials in the client portal:</strong> After activation, open <code>Services → My Services</code> to view server endpoints, ports, credentials, and subscription URLs.</li>
-          <li data-lang="zh"><strong>客户端导入与测速切换</strong>：将订阅地址导入常用标准客户端后，建议分别测试 <code>s1</code>~<code>s5</code> 不同线路在当前宽带下的延迟与稳定性，固定使用体验最好的一条。</li>
-          <li data-lang="en"><strong>Import &amp; benchmark nodes:</strong> Import the subscription URL into your preferred client, test latency across the provided servers (such as <code>s1</code>–<code>s5</code>), and pin the steadiest route for your ISP.</li>
+          <li data-lang="zh"><strong>核验优惠码下单</strong>：选好套餐（新手优先 LA 500），先月付试水；具体每一步填什么可对照 <a href="./justmysocks-checkout-coupon.html">《下单与优惠码使用详解》</a>。</li>
+          <li data-lang="en"><strong>Complete checkout with promo code:</strong> Start with monthly billing on your chosen plan (LA 500 for most users)—see our <a href="./justmysocks-checkout-coupon.html">Checkout Walkthrough</a>.</li>
+          <li data-lang="zh"><strong>获取订阅并导入客户端</strong>：付款激活后在 <code>Services → My Services</code> 复制订阅地址导入标准客户端，详细排查思路看 <a href="./client-setup-guide.html">《购买后客户端配置与排查指南》</a>。</li>
+          <li data-lang="en"><strong>Import credentials &amp; benchmark nodes:</strong> Grab your subscription URL under <code>Services → My Services</code> and follow our <a href="./client-setup-guide.html">Client Setup &amp; Troubleshooting Guide</a>.</li>
         </ol>
 
         <h2 id="faq">
@@ -266,6 +320,19 @@
 
         <div class="faq-list">
           <details class="faq-item" open>
+            <summary>
+              <span data-lang="zh">官网支持哪些支付方式？可以用支付宝吗？</span>
+              <span data-lang="en">Which payment methods are supported?</span>
+            </summary>
+            <p data-lang="zh">
+              Just My Socks 结账页通常会提供支付宝、PayPal 以及国际银行卡等方式（具体可用渠道会随支付网关维护动态调整，请以结账页实时选项为准）。
+            </p>
+            <p data-lang="en">
+              Just My Socks checkout commonly supports Alipay, PayPal, and major cards. Available gateways can vary occasionally, so confirm on the live checkout screen.
+            </p>
+          </details>
+
+          <details class="faq-item">
             <summary>
               <span data-lang="zh">支持退款吗？有哪些条件？</span>
               <span data-lang="en">Is there a refund policy?</span>
@@ -307,21 +374,21 @@
 
         <section class="related-box">
           <h2>
-            <span data-lang="zh">继续阅读</span>
-            <span data-lang="en">Continue Reading</span>
+            <span data-lang="zh">下一步教程</span>
+            <span data-lang="en">Next Steps</span>
           </h2>
           <div class="related-grid">
-            <a class="related-link" href="./network-routes-explained.html">
-              <span data-lang="zh">网络基础</span>
-              <span data-lang="en">Networking</span>
-              <strong data-lang="zh">一文看懂 CN2 GIA、AS9929 与 CMI：出海业务怎么选线路？</strong>
-              <strong data-lang="en">CN2 GIA, AS9929 &amp; CMI Explained: Choosing Cross-Border Routes</strong>
+            <a class="related-link" href="./justmysocks-checkout-coupon.html">
+              <span data-lang="zh">第 2 步 · 选购与下单</span>
+              <span data-lang="en">Step 2 · Checkout</span>
+              <strong data-lang="zh">Just My Socks 下单、支付方式与优惠码 JMS9272283 使用详解</strong>
+              <strong data-lang="en">Just My Socks Checkout, Payment Methods &amp; Promo Code Guide</strong>
             </a>
-            <a class="related-link" href="./overseas-ai-workflow.html">
-              <span data-lang="zh">AI 出海工作流</span>
-              <span data-lang="en">AI Workflows</span>
-              <strong data-lang="zh">AI 出海日常效率清单：网络环境、账号隔离与多模型协作</strong>
-              <strong data-lang="en">Global AI Productivity Checklist: Connectivity, Profiles &amp; Tooling</strong>
+            <a class="related-link" href="./client-setup-guide.html">
+              <span data-lang="zh">第 3 步 · 配置与排查</span>
+              <span data-lang="en">Step 3 · Setup</span>
+              <strong data-lang="zh">购买后怎么用？后台参数获取、客户端导入与故障排查指南</strong>
+              <strong data-lang="en">After Purchase: Portal Credentials, Client Setup &amp; Troubleshooting</strong>
             </a>
           </div>
         </section>
@@ -336,7 +403,7 @@
           <li><a href="#overview"><span data-lang="zh">一、定位与特点</span><span data-lang="en">1. Overview</span></a></li>
           <li><a href="#plans"><span data-lang="zh">二、套餐参数对比</span><span data-lang="en">2. Plan Comparison</span></a></li>
           <li><a href="#regions"><span data-lang="zh">三、区域选型避坑</span><span data-lang="en">3. Regional Caveats</span></a></li>
-          <li><a href="#setup"><span data-lang="zh">四、上手配置流程</span><span data-lang="en">4. Setup Workflow</span></a></li>
+          <li><a href="#setup"><span data-lang="zh">四、购买与上手速览</span><span data-lang="en">4. Onboarding</span></a></li>
           <li><a href="#faq"><span data-lang="zh">五、常见问题 FAQ</span><span data-lang="en">5. FAQ</span></a></li>
         </ul>
       </aside>
@@ -356,8 +423,9 @@
         </div>
         <div class="footer-links">
           <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
-          <a href="./network-routes-explained.html"><span data-lang="zh">线路科普</span><span data-lang="en">Routes Guide</span></a>
-          <a href="./overseas-ai-workflow.html"><span data-lang="zh">AI 出海清单</span><span data-lang="en">AI Workflow</span></a>
+          <a href="./justmysocks-checkout-coupon.html"><span data-lang="zh">下单优惠</span><span data-lang="en">Checkout</span></a>
+          <a href="./client-setup-guide.html"><span data-lang="zh">配置教程</span><span data-lang="en">Setup</span></a>
+          <a href="./network-routes-explained.html"><span data-lang="zh">线路科普</span><span data-lang="en">Routes</span></a>
           <a href="../about.html"><span data-lang="zh">关于与声明</span><span data-lang="en">About &amp; Disclosure</span></a>
         </div>
       </div>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Just My Socks 下单、支付方式与优惠码 JMS9272283 使用详解 — 名尚AI出海前线</title>
+  <meta name="description" content="手把手讲解 Just My Socks 选周期省钱方案、优惠码 JMS9272283 填写核验位置、常见支付方式及下单防踩坑注意事项。">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/app.js"></script>
+</head>
+<body data-title-zh="Just My Socks 下单与优惠码使用详解 — 名尚AI出海前线" data-title-en="Just My Socks Checkout &amp; Promo Code Walkthrough — Mingshang AI Global Frontline">
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 18V6l8 7 8-7v12"/>
+            <path d="M4 18h16"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-lang="zh">名尚AI出海前线</span>
+          <span class="brand-name" data-lang="en">Mingshang AI Global Frontline</span>
+          <span class="brand-sub" data-lang="zh">跨境效率工具 · 线路与AI实操笔记</span>
+          <span class="brand-sub" data-lang="en">Cross-Border Connectivity &amp; AI Workflow Notes</span>
+        </span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="site-nav" data-site-nav aria-label="Primary">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <a href="./justmysocks-guide.html"><span data-lang="zh">套餐指南</span><span data-lang="en">Plans</span></a>
+          <a href="./justmysocks-checkout-coupon.html" class="active"><span data-lang="zh">下单优惠</span><span data-lang="en">Checkout</span></a>
+          <a href="./client-setup-guide.html"><span data-lang="zh">配置教程</span><span data-lang="en">Setup</span></a>
+          <a href="../about.html"><span data-lang="zh">关于名尚</span><span data-lang="en">About</span></a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="article-layout">
+      <article class="prose">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <span>/</span>
+          <span data-lang="zh">选购与下单</span>
+          <span data-lang="en">Buying</span>
+        </nav>
+
+        <header class="article-header">
+          <div class="meta-row">
+            <span class="tag" data-lang="zh">选购与下单</span>
+            <span class="tag" data-lang="en">Buying</span>
+            <span data-lang="zh">作者：名尚</span>
+            <span data-lang="en">By Mingshang</span>
+            <span data-lang="zh">更新于 2026-12-28</span>
+            <span data-lang="en">Updated Dec 28, 2026</span>
+          </div>
+
+          <h1 data-lang="zh">Just My Socks 下单、支付方式与优惠码 JMS9272283 使用详解</h1>
+          <h1 data-lang="en">Just My Socks Checkout, Payment Methods &amp; Promo Code Guide</h1>
+
+          <p class="article-lead" data-lang="zh">
+            很多第一次购买海外云服务的用户会卡在英文结账页：计费周期选哪个划算？优惠码填在哪个框？支持支付宝吗？这篇教程按结账页从上到下的顺序，把每一步拆解清楚。
+          </p>
+          <p class="article-lead" data-lang="en">
+            First time navigating an overseas WHMCS billing portal? This guide walks through billing cycles, applying promo code JMS9272283, supported payment gateways, and simple habits to avoid checkout issues.
+          </p>
+        </header>
+
+        <div class="disclosure-bar">
+          <span data-lang="zh"><strong>独立说明：</strong>本站为名尚个人运营的教程博客，非官方页面。文中前往 Just My Socks 的链接含联盟推荐标识，不会增加你的费用。</span>
+          <span data-lang="en"><strong>Disclosure:</strong> This is an independent guide published by Mingshang. Outbound links to Just My Socks contain affiliate parameters at no additional cost to you.</span>
+        </div>
+
+        <h2 id="before-buy">
+          <span data-lang="zh">一、下单前先复制优惠码 &amp; 算清周期差价</span>
+          <span data-lang="en">1. Copy the Promo Code &amp; Compare Billing Cycles</span>
+        </h2>
+
+        <p data-lang="zh">
+          Just My Socks 的账单系统支持 <strong>月付（Monthly）、季付（Quarterly）、半年付（Semi-Annually）和年付（Annually）</strong>。年付通常相当于“付 10 个月用 12 个月”，叠加常用循环优惠码 <code>JMS9272283</code>（约 5.2% 折扣）后，长期成本更低：
+        </p>
+        <p data-lang="en">
+          Just My Socks supports <strong>Monthly, Quarterly, Semi-Annual, and Annual</strong> billing. Annual cycles generally include roughly two months of savings, and stacking the recurring promo code <code>JMS9272283</code> (~5.2% off) reduces renewals further:
+        </p>
+
+        <div class="price-calc-box">
+          <div class="calc-item">
+            <div class="calc-label" data-lang="zh">LA 500 月付参考（折后）</div>
+            <div class="calc-label" data-lang="en">LA 500 Monthly (w/ code)</div>
+            <div class="calc-val">~$5.57 / mo</div>
+            <div class="calc-note" data-lang="zh">原价 $5.88，首次推荐先月付试水</div>
+            <div class="calc-note" data-lang="en">Base $5.88; best for first-month testing</div>
+          </div>
+          <div class="calc-item">
+            <div class="calc-label" data-lang="zh">LA 500 年付原价参考</div>
+            <div class="calc-label" data-lang="en">LA 500 Annual (Base)</div>
+            <div class="calc-val">$58.88 / yr</div>
+            <div class="calc-note" data-lang="zh">较按月付 12 次省约 2 个月费用</div>
+            <div class="calc-note" data-lang="en">Saves ~2 months vs. paying monthly</div>
+          </div>
+          <div class="calc-item highlight">
+            <div class="calc-label" data-lang="zh">年付 + 优惠码 JMS9272283</div>
+            <div class="calc-label" data-lang="en">Annual + JMS9272283</div>
+            <div class="calc-val">~$55.82 / yr</div>
+            <div class="calc-note" data-lang="zh">折合每月约 $4.65（以结账页为准）</div>
+            <div class="calc-note" data-lang="en">~$4.65/mo effective (verify at checkout)</div>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <h3 data-lang="zh">先复制优惠码，再前往官网</h3>
+          <h3 data-lang="en">Copy the Code Before Opening the Portal</h3>
+          <p data-lang="zh">
+            建议点击下方按钮把 <code>JMS9272283</code> 复制到剪贴板，然后点蓝色按钮进入 Just My Socks 官方门户选购（建议先看清自己宽带类型再选区域）。
+          </p>
+          <p data-lang="en">
+            Copy <code>JMS9272283</code> to your clipboard first, then open the official Just My Socks portal to select your plan and billing cycle.
+          </p>
+          <div class="cta-row">
+            <button type="button" class="coupon-pill" data-copy-text="JMS9272283">
+              <span data-lang="zh">一键复制优惠码：JMS9272283</span>
+              <span data-lang="en">Copy Promo Code: JMS9272283</span>
+            </button>
+            <span class="coupon-feedback" aria-live="polite"></span>
+            <a class="btn btn-primary" href="https://justmysocks.net/members/aff.php?aff=40893" target="_blank" rel="noopener sponsored">
+              <span data-lang="zh">前往 Just My Socks 官网下单 ↗</span>
+              <span data-lang="en">Open Just My Socks Checkout ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <h2 id="steps">
+          <span data-lang="zh">二、手把手 5 步完成下单与核验优惠码</span>
+          <span data-lang="en">2. Five-Step Checkout &amp; Promo Verification</span>
+        </h2>
+
+        <div class="step-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3 data-lang="zh">进入官网选择套餐并点 Order Now</h3>
+              <h3 data-lang="en">Choose Your Plan &amp; Click Order Now</h3>
+              <p data-lang="zh">
+                进入 Just My Socks 门户后，在顶部或首页点 <code>Services → Order New Services</code>。个人日常和 AI 办公优先选 <strong>LA 500</strong>，多设备或小团队选 <strong>LA 1000</strong>（如果页面显示英文，右上角语言菜单通常可切换中文界面）。
+              </p>
+              <p data-lang="en">
+                Inside the portal, go to <code>Services → Order New Services</code>. Pick <strong>LA 500</strong> for solo daily workflows or <strong>LA 1000</strong> for unlimited concurrent devices.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3 data-lang="zh">选择计费周期（Choose Billing Cycle）</h3>
+              <h3 data-lang="en">Select Your Billing Cycle</h3>
+              <p data-lang="zh">
+                在下拉菜单里选 <code>Monthly</code>（月付，推荐新手首次体验）或 <code>Annually</code>（年付更划算），确认右侧汇总栏无误后点击 <strong>Continue</strong>。
+              </p>
+              <p data-lang="en">
+                Select <code>Monthly</code> (recommended for testing your local ISP first) or <code>Annually</code> for maximum savings, then click <strong>Continue</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3 data-lang="zh">粘贴优惠码并点击 Validate Code</h3>
+              <h3 data-lang="en">Apply Promo Code &amp; Click Validate Code</h3>
+              <p data-lang="zh">
+                来到购物车核对页（Review &amp; Checkout），在左侧 <strong>Apply Promo Code</strong> 输入框粘贴 <code>JMS9272283</code>，点击旁边的 <strong>Validate Code</strong>。页面出现绿色成功提示且总价立减后，再点击 <strong>Checkout</strong>。
+              </p>
+              <p data-lang="en">
+                On the Review &amp; Checkout page, paste <code>JMS9272283</code> into the <strong>Apply Promo Code</strong> box and click <strong>Validate Code</strong>. Confirm the discounted total before clicking <strong>Checkout</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h3 data-lang="zh">填写账号信息（真实邮箱 + 拼音/英文地址）</h3>
+              <h3 data-lang="en">Complete Account Registration Details</h3>
+              <p data-lang="zh">
+                新用户需填写姓名、邮箱、所在国家（如实选实际所在地）和密码。务必填<strong>能正常收信的常用邮箱</strong>，后续账单、节点更新通知和工单都靠它接收；密码建议单独设置不要和邮箱密码相同。
+              </p>
+              <p data-lang="en">
+                Enter your name, an active email you check regularly, your actual country/region, and a strong unique password. Keep this inbox accessible for billing notices and support tickets.
+              </p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">05</div>
+            <div class="step-body">
+              <h3 data-lang="zh">选择支付方式并完成激活</h3>
+              <h3 data-lang="en">Select Payment Method &amp; Complete Order</h3>
+              <p data-lang="zh">
+                勾选同意服务条款（Terms of Service），选好付款方式后点 <strong>Complete Order</strong> 跳转完成付款。付款成功后系统一般 1–2 分钟内自动开通，直接在客户后台 <code>Services → My Services</code> 就能看到你的服务。
+              </p>
+              <p data-lang="en">
+                Agree to the Terms of Service, select your preferred payment gateway, and click <strong>Complete Order</strong>. Activation typically completes within 1–2 minutes under <code>Services → My Services</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="payment-tips">
+          <span data-lang="zh">三、支付方式与避坑提醒</span>
+          <span data-lang="en">3. Payment Notes &amp; Common Pitfalls</span>
+        </h2>
+
+        <ul>
+          <li data-lang="zh"><strong>常见支付方式</strong>：结账页通常会提供支付宝（Alipay）、PayPal、国际信用卡/借记卡等选项；不同时间段支付网关可能略有调整，以结账页实时展示为准。</li>
+          <li data-lang="en"><strong>Payment gateways:</strong> Alipay, PayPal, and major cards are commonly offered at checkout; check the live billing screen for currently enabled methods.</li>
+          <li data-lang="zh"><strong>避免重复提交未付款订单</strong>：如果在跳转付款页面中途关闭了窗口，不要重新从头下单，直接进入后台 <code>Billing → My Invoices</code> 找到刚才的 <code>Unpaid</code> 账单继续付款即可，防止触发账单风控。</li>
+          <li data-lang="en"><strong>Do not spam unpaid orders:</strong> If a payment tab closes midway, go to <code>Billing → My Invoices</code> and pay the existing unpaid invoice rather than creating duplicate orders.</li>
+          <li data-lang="zh"><strong>资料保持真实一致</strong>：国家/地区选项请与当前网络及个人实际情况一致，不要胡乱填写虚假信息，以免系统防欺诈校验拦截订单。</li>
+          <li data-lang="en"><strong>Keep billing info accurate:</strong> Enter accurate country and email details so automated fraud filters do not hold your order.</li>
+        </ul>
+
+        <section class="related-box">
+          <h2>
+            <span data-lang="zh">付款完成后，看下一步教程</span>
+            <span data-lang="en">Next Step After Payment</span>
+          </h2>
+          <div class="related-grid">
+            <a class="related-link" href="./client-setup-guide.html">
+              <span data-lang="zh">第 3 步 · 配置与排查</span>
+              <span data-lang="en">Step 3 · Setup</span>
+              <strong data-lang="zh">购买后怎么用？后台参数获取、客户端导入与故障排查指南</strong>
+              <strong data-lang="en">After Purchase: Portal Credentials, Client Setup &amp; Troubleshooting</strong>
+            </a>
+            <a class="related-link" href="./justmysocks-guide.html">
+              <span data-lang="zh">返回第 1 步 · 套餐对比</span>
+              <span data-lang="en">Back to Step 1 · Plans</span>
+              <strong data-lang="zh">Just My Socks 套餐对比、线路选择与上手配置指南</strong>
+              <strong data-lang="en">Just My Socks Plans, Route Comparison &amp; Setup Guide</strong>
+            </a>
+          </div>
+        </section>
+      </article>
+
+      <aside class="toc-sidebar" aria-label="Table of contents">
+        <div class="toc-title">
+          <span data-lang="zh">本文目录</span>
+          <span data-lang="en">On This Page</span>
+        </div>
+        <ul class="toc-list">
+          <li><a href="#before-buy"><span data-lang="zh">一、优惠码与周期差价</span><span data-lang="en">1. Promo &amp; Cycles</span></a></li>
+          <li><a href="#steps"><span data-lang="zh">二、5 步结账流程</span><span data-lang="en">2. 5-Step Checkout</span></a></li>
+          <li><a href="#payment-tips"><span data-lang="zh">三、支付与避坑提醒</span><span data-lang="en">3. Payment Tips</span></a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>
+            <span data-lang="zh">名尚AI出海前线</span>
+            <span data-lang="en">Mingshang AI Global Frontline</span>
+          </strong>
+          <p data-lang="zh">独立个人公开笔记，聚焦海外 AI 协作工具与跨境网络基础设施科普。</p>
+          <p data-lang="en">Independent public field notes on global AI tooling and cross-border network infrastructure.</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+          <a href="./justmysocks-guide.html"><span data-lang="zh">套餐指南</span><span data-lang="en">Plans</span></a>
+          <a href="./client-setup-guide.html"><span data-lang="zh">配置教程</span><span data-lang="en">Setup</span></a>
+          <a href="../about.html"><span data-lang="zh">关于与声明</span><span data-lang="en">About &amp; Disclosure</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <span data-lang="zh">名尚AI出海前线</span><span data-lang="en">Mingshang AI Global Frontline</span></span>
+        <span><span data-lang="zh">价格与折扣以服务商官网结账页实时显示为准</span><span data-lang="en">Verify live pricing &amp; discounts at checkout</span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
