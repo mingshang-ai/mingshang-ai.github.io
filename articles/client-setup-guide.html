@@ -88,133 +88,112 @@
         </figure>
 
         <h2 id="find-credentials">
-          <span data-lang="zh">一、付款后在哪里找订阅链接与节点参数？</span>
-          <span data-lang="en">1. Where to Find Your Subscription Link &amp; Credentials</span>
+          <span data-lang="zh">一、付款后在哪里找订阅链接？（实拍红框标注）</span>
+          <span data-lang="en">1. Where to Find Your Subscription Link (Annotated Portal Screenshots)</span>
         </h2>
-
-        <figure class="diagram-figure">
-          <div class="diagram-header">
-            <span>
-              <span data-lang="zh">购买后配置上手 4 步总览图</span>
-              <span data-lang="en">4-Step Post-Purchase Setup Flow</span>
-            </span>
-            <span class="diagram-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-          </div>
-          <div class="diagram-body">
-            <div class="flow-visual">
-              <div class="flow-node">
-                <span class="flow-badge">STEP 01</span>
-                <h4 data-lang="zh">进官网后台</h4>
-                <h4 data-lang="en">Open Portal</h4>
-                <p data-lang="zh">进入 Services → My Services 点开 Active 套餐</p>
-                <p data-lang="en">Go to Services → My Services and open your Active plan</p>
-              </div>
-              <div class="flow-node is-accent">
-                <span class="flow-badge">STEP 02</span>
-                <h4 data-lang="zh">复制订阅链接</h4>
-                <h4 data-lang="en">Copy Sub URL</h4>
-                <p data-lang="zh">复制 Subscription URL（以后自动同步新 IP）</p>
-                <p data-lang="en">Copy the Subscription URL for automatic node updates</p>
-              </div>
-              <div class="flow-node">
-                <span class="flow-badge">STEP 03</span>
-                <h4 data-lang="zh">导入并刷新</h4>
-                <h4 data-lang="en">Import &amp; Sync</h4>
-                <p data-lang="zh">粘贴到常用跨平台客户端并拉取 s1~s5 节点</p>
-                <p data-lang="en">Paste into your client and pull the s1–s5 server list</p>
-              </div>
-              <div class="flow-node is-accent">
-                <span class="flow-badge">STEP 04</span>
-                <h4 data-lang="zh">测速选最优线</h4>
-                <h4 data-lang="en">Test &amp; Pin</h4>
-                <p data-lang="zh">选延迟最稳的线路并开启规则分流即可使用</p>
-                <p data-lang="en">Pin the steadiest endpoint and turn on rule routing</p>
-              </div>
-            </div>
-          </div>
-          <figcaption class="diagram-caption">
-            <span data-lang="zh">建议全端统一使用订阅地址导入，切勿把个人订阅链接公开分享给他人。</span>
-            <span data-lang="en">Use your private subscription link across your own devices and never share it publicly.</span>
-          </figcaption>
-        </figure>
 
         <div class="step-grid">
           <div class="step-card">
             <div class="step-num">01</div>
             <div class="step-body">
-              <h3 data-lang="zh">登录 Just My Socks 客户中心</h3>
-              <h3 data-lang="en">Sign In to the Client Portal</h3>
+              <h3 data-lang="zh">登录后台进入「我的服务」，点开绿色「可用 / Active」套餐</h3>
+              <h3 data-lang="en">Open "My Services" &amp; Click Your Active Plan</h3>
               <p data-lang="zh">
-                用刚注册的邮箱和密码登录官网后台，点击顶部菜单 <code>Services → My Services</code>，点击状态为 <code>Active</code>（已激活）的那一行套餐进入详情页。
+                用刚注册的邮箱和密码登录官网后台，点击顶部菜单 <code>服务 → 我的服务</code>（英文界面为 <code>Services → My Services</code>），在列表里找到状态为绿色 <strong>可用（Active）</strong> 的那一行套餐点进去。
               </p>
               <p data-lang="en">
-                Log in with your registered email, open <code>Services → My Services</code>, and click your <code>Active</code> plan to view its management dashboard.
+                Log in with your registered email, open <code>Services → My Services</code>, and click the row marked green <strong>Active</strong> to enter your plan dashboard.
               </p>
+              <figure class="shot-figure">
+                <img src="../assets/images/portal-01-services.jpg" alt="Just My Socks 我的服务页面实拍标注：定位顶部服务菜单与绿色可用套餐行" loading="lazy" width="1024" height="658">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 1：在「我的产品 &amp; 服务」页点开绿色「可用 / Active」套餐行（个人服务编号已脱敏处理）。</span>
+                  <span data-lang="en">Fig. 1: Open the green Active service row under My Services (service IDs masked for privacy).</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
 
           <div class="step-card">
             <div class="step-num">02</div>
             <div class="step-body">
-              <h3 data-lang="zh">优先复制「订阅链接（Subscription Link）」</h3>
-              <h3 data-lang="en">Copy the Subscription Link (Recommended)</h3>
+              <h3 data-lang="zh">查看 VLESS/Reality 提示与流量进度，点击「订阅」标签</h3>
+              <h3 data-lang="en">Review the VLESS/Reality Notice &amp; Open the Subscription Tab</h3>
               <p data-lang="zh">
-                在详情页里你会看到两类信息：一是单条手动参数（服务器域名、端口、密码、协议），二是 <strong>Subscription（一键订阅地址）</strong>。强烈建议直接复制<strong>订阅地址</strong>导入——以后官方自动更换节点 IP 时，你在客户端里点一下“更新订阅”就能同步，不用一条条手填。
+                进入详情页后可以看到当前已用流量与每月重置日期，以及顶部的 <strong>VLESS/Reality 协议迁移提醒</strong>（请务必使用新版客户端以支持 VLESS/Reality 协议，优先选 <code>s2 / s3 / s4 / s5 / s801</code> 节点）。点击上方 <strong>「订阅」</strong> 标签进入一键订阅页。
               </p>
               <p data-lang="en">
-                The page lists individual server parameters alongside a <strong>Subscription URL</strong>. Use the subscription URL whenever possible—if an endpoint rotates automatically later, a single subscription refresh keeps your client updated.
+                Inside the service overview, you can track monthly data usage and review the <strong>VLESS/Reality notice</strong> (use an up-to-date client supporting VLESS/Reality and pick endpoints such as <code>s2–s5</code> or <code>s801</code>). Click the <strong>Subscription</strong> tab to get your one-click links.
               </p>
+              <figure class="shot-figure">
+                <img src="../assets/images/portal-02-overview.jpg" alt="Just My Socks 服务详情页实拍标注：订阅标签、VLESS/Reality 提示与流量进度条" loading="lazy" width="1024" height="680">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 2：点击「订阅」标签获取一键链接；留意黄色框内 VLESS/Reality 协议提醒与月流量重置日期。</span>
+                  <span data-lang="en">Fig. 2: Click the Subscription tab, note the VLESS/Reality client requirement, and monitor monthly traffic here.</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
 
           <div class="step-card">
             <div class="step-num">03</div>
             <div class="step-body">
-              <h3 data-lang="zh">导入标准客户端并拉取节点</h3>
-              <h3 data-lang="en">Import Into Your Preferred Client</h3>
+              <h3 data-lang="zh">按所用客户端复制对应的「标准订阅」或「Clash / Mihomo 订阅」</h3>
+              <h3 data-lang="en">Copy the Matching Standard or Mihomo / Clash.Meta YAML Link</h3>
               <p data-lang="zh">
-                打开你常用的开源/标准跨平台代理客户端（支持通用订阅格式），在「订阅设置 / Profiles / 订阅管理」里粘贴刚刚复制的订阅地址，保存并点击「更新订阅」，列表中就会自动出现 <code>s1</code>~<code>s5</code> 等多条线路。
+                进入「应用订阅」页后，后台已按客户端类型分好两类链接（主链接如拉取失败可换用下方的<strong>备用镜像链接</strong>）：
+                <br>• <strong>标准订阅</strong>：适用于 v2rayN、Shadowrocket、Hiddify、Sing-box 等常规客户端；
+                <br>• <strong>Mihomo / Clash.Meta YAML 订阅</strong>（带 <code>&amp;format=clash</code>）：适用于 Clash Verge Rev 等基于 Mihomo 内核的客户端。
               </p>
               <p data-lang="en">
-                Paste the subscription URL into your preferred standard cross-platform proxy client under Subscriptions/Profiles, save, and refresh to load the <code>s1</code>–<code>s5</code> server list automatically.
+                On the Subscription tab, click <strong>Copy</strong> on the link matching your client (use the Backup Mirror URL if the primary URL fails to fetch):
+                <br>• <strong>Standard Subscription:</strong> For v2rayN, Shadowrocket, Hiddify, and Sing-box clients;
+                <br>• <strong>Mihomo / Clash.Meta YAML</strong> (<code>&amp;format=clash</code>): For Clash Verge Rev and Mihomo-based apps.
               </p>
+              <figure class="shot-figure">
+                <img src="../assets/images/portal-03-subscription.jpg" alt="Just My Socks 应用订阅页面实拍标注：标准订阅、备用镜像链接与 Clash/Mihomo YAML 订阅" loading="lazy" width="1024" height="661">
+                <figcaption class="shot-caption">
+                  <span data-lang="zh">图 3：按客户端类型点击右侧蓝色「复制」按钮即可一键导入（示例图中专属参数已完全打码）。</span>
+                  <span data-lang="en">Fig. 3: Click Copy beside Standard or Mihomo/Clash YAML subscription (personal tokens fully masked).</span>
+                </figcaption>
+              </figure>
             </div>
           </div>
 
           <div class="step-card">
             <div class="step-num">04</div>
             <div class="step-body">
-              <h3 data-lang="zh">测速选线并开启代理模式</h3>
-              <h3 data-lang="en">Benchmark Endpoints &amp; Enable Routing</h3>
+              <h3 data-lang="zh">客户端更新订阅、测速并优先选中 VLESS/Reality 线路</h3>
+              <h3 data-lang="en">Refresh Profile, Benchmark &amp; Pin a VLESS/Reality Route</h3>
               <p data-lang="zh">
-                选中延迟最低、晚高峰最稳的一条线路，开启客户端的规则分流模式（日常建议用智能规则分流，国内常用网站直连、海外开发与 AI 平台走优化线路），即可开始正常使用。
+                将复制好的订阅链接粘贴到客户端的「订阅/配置（Profiles）」里点击更新，拉取全部节点后做一次延迟测试。按官方建议优先选择 <code>s2 / s3 / s4 / s5 / s801</code> 等 <strong>VLESS/Reality</strong> 线路，并开启规则分流模式即可日常使用。
               </p>
               <p data-lang="en">
-                Run a quick latency test across the servers, pin the steadiest route for your local ISP, and enable rule-based routing so local sites stay direct while overseas AI tools route through your server.
+                Paste the URL under Subscriptions/Profiles, update to load all servers, benchmark latency, pin a steady <strong>VLESS/Reality</strong> server (<code>s2–s5</code> or <code>s801</code>), and turn on rule-based routing.
               </p>
             </div>
           </div>
         </div>
 
         <h2 id="pick-node">
-          <span data-lang="zh">二、LA 套餐里的 s1~s5 节点怎么挑？</span>
-          <span data-lang="en">2. How to Pick Among s1–s5 Servers (LA Plans)</span>
+          <span data-lang="zh">二、LA 套餐里的 s1~s5 / s801 节点怎么挑？</span>
+          <span data-lang="en">2. How to Pick Among s1–s5 &amp; s801 Servers (LA Plans)</span>
         </h2>
 
         <p data-lang="zh">
-          以最热门的洛杉矶（LA）系列为例，后台通常会同时给出 <code>s1</code> 到 <code>s5</code>（有时包含更多）多条不同骨干路由的线路：
+          根据 Just My Socks 后台最新公告，绝大多数节点已经升级为 <strong>VLESS/Reality</strong> 协议（传统 Shadowsocks <code>s1</code> 仅作临时兼容）：
         </p>
         <p data-lang="en">
-          Los Angeles plans typically bundle multiple endpoints (<code>s1</code> through <code>s5</code>) backed by different upstream routes:
+          Per the latest portal notice, most Just My Socks endpoints have migrated to <strong>VLESS/Reality</strong> (legacy Shadowsocks <code>s1</code> remains temporary fallback only):
         </p>
 
         <ul>
-          <li data-lang="zh"><strong>优先看标注 CN2 GIA 的节点</strong>：对电信、联通和三网晚高峰普遍最稳，抖动小，是日常写代码、开海外 AI 网页对话的首选。</li>
-          <li data-lang="en"><strong>Start with CN2 GIA endpoints:</strong> Typically deliver the most consistent evening performance across China Telecom, Unicom, and general broadband.</li>
-          <li data-lang="zh"><strong>按晚高峰实测决定</strong>：不同省市宽带差异很大，建议在晚上 21:00 左右对所有节点测一次延迟和网页打开流畅度，把最好用的 1–2 条固定为常用，其余留作备用。</li>
-          <li data-lang="en"><strong>Benchmark at peak hours:</strong> Regional ISP routing varies—test all endpoints around 9:00 PM local time and keep the top 1–2 as primary with the rest as fallback.</li>
-          <li data-lang="zh"><strong>尽量使用域名而非硬写 IP</strong>：后台提供的服务器地址（如 <code>cXXsX.jamjams.net</code> 形式）指向动态解析，官方自动换 IP 时用域名或订阅能无缝衔接。</li>
-          <li data-lang="en"><strong>Keep hostnames instead of hardcoded IPs:</strong> Official domain endpoints update seamlessly when automated IP rotation runs.</li>
+          <li data-lang="zh"><strong>首选 VLESS/Reality 节点（s2 / s3 / s4 / s5 / s801）</strong>：如果导入后只看到 <code>s1</code>，说明客户端版本过旧或勾选了过滤条件，请先升级客户端（如新版 v2rayN、Clash Verge Rev 或 Shadowrocket）再重新更新订阅。</li>
+          <li data-lang="en"><strong>Prefer VLESS/Reality nodes (s2–s5 / s801):</strong> If only <code>s1</code> appears after import, update your proxy app to a VLESS/Reality-capable release and remove any VLESS exclusion filter before refreshing.</li>
+          <li data-lang="zh"><strong>按晚高峰实测决定</strong>：不同省市宽带差异很大，建议在晚上 21:00 左右对所有 VLESS 节点测一次延迟和流畅度，把最好用的 1–2 条固定为常用，其余留作备用。</li>
+          <li data-lang="en"><strong>Benchmark at peak hours:</strong> Regional ISP routing varies—test all VLESS endpoints around 9:00 PM local time and keep the top 1–2 as primary with the rest as fallback.</li>
+          <li data-lang="zh"><strong>优先用一键订阅而非手写 IP</strong>：后台官方自动轮换 IP 时，使用订阅链接只需在客户端里点一下“更新订阅”即可无缝衔接。</li>
+          <li data-lang="en"><strong>Use subscription links over hardcoded IPs:</strong> When automated IP rotation occurs, refreshing your subscription updates every server automatically.</li>
         </ul>
 
         <h2 id="troubleshooting">
