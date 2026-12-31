@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>购买后怎么用？Just My Socks 后台参数获取、客户端导入与故障排查 — 名尚AI出海前线</title>
-  <meta name="description" content="Just My Socks 付款激活后的完整上手教程：去哪复制订阅链接、桌面端与手机端导入思路、s1~s5 线路挑选及 5 个高频问题排查。">
+  <title>Just My Socks 客户端下载（Jamjams 官方 App）与后台订阅配置指南 — 名尚AI出海前线</title>
+  <meta name="description" content="Just My Socks 官方客户端 Jamjams（Windows/macOS/iOS）与安卓 v2rayNG / Clash Verge Rev 下载安装教程，含后台订阅红框实拍标注与 VLESS/Reality 排查。">
   <link rel="icon" type="image/png" href="../assets/images/favicon.png">
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/style.css">
@@ -67,18 +67,18 @@
             <span class="tag tag-blue" data-lang="en">Setup</span>
             <span data-lang="zh">作者：名尚</span>
             <span data-lang="en">By Mingshang</span>
-            <span data-lang="zh">更新于 2026-12-28</span>
-            <span data-lang="en">Updated Dec 28, 2026</span>
+            <span data-lang="zh">更新于 2027-01-01</span>
+            <span data-lang="en">Updated Jan 1, 2027</span>
           </div>
 
-          <h1 data-lang="zh">购买后怎么用？后台参数获取、客户端导入与故障排查指南</h1>
-          <h1 data-lang="en">After Purchase: Portal Credentials, Client Setup &amp; Troubleshooting</h1>
+          <h1 data-lang="zh">Just My Socks 客户端下载（Jamjams 官方 App）与后台配置排查指南</h1>
+          <h1 data-lang="en">Just My Socks App Download (Jamjams), Portal Setup &amp; Troubleshooting</h1>
 
           <p class="article-lead" data-lang="zh">
-            Just My Socks 本身不提供独立傻瓜式 App，而是提供标准的代理协议参数与一键订阅地址。只要按下面 4 步导入常用客户端，Windows、macOS 和手机几分钟就能配好，以后自动同步更新。
+            买完 Just My Socks 怎么下软件、怎么导入线路？官方已经推出专属客户端 <strong>Jamjams</strong>（支持 Windows / macOS / iOS，原生兼容最新 VLESS/Reality 协议），同时全平台也兼容 v2rayN、Clash Verge Rev、v2rayNG 等主流客户端。下面按“下载软件 → 复制订阅 → 选线排查”一步步带你看清。
           </p>
           <p class="article-lead" data-lang="en">
-            Just My Socks provides standard proxy endpoints and subscription URLs rather than a proprietary desktop app. Follow these four steps to import your subscription cleanly across Windows, macOS, and mobile devices.
+            Just My Socks offers its official companion client <strong>Jamjams</strong> (Windows, macOS, and iOS with native VLESS/Reality support) alongside full compatibility with standard open-source apps like v2rayNG, Clash Verge Rev, and v2rayN. Follow this complete download-to-connection walkthrough.
           </p>
         </header>
 
@@ -86,9 +86,132 @@
           <img src="../assets/images/cover-setup.jpg" alt="Multi-device client synchronization and setup illustration" width="1200" height="675">
         </figure>
 
+        <h2 id="download-apps">
+          <span data-lang="zh">一、客户端怎么下载？（首选官方 Jamjams + 全平台汇总）</span>
+          <span data-lang="en">1. Download the Client App (Official Jamjams &amp; Platform Options)</span>
+        </h2>
+
+        <p data-lang="zh">
+          如果你用的是 <strong>Windows、macOS 或 iPhone / iPad</strong>，最省心的方案是直接安装 Just My Socks 官方推荐的专属客户端 <strong>Jamjams</strong>（安装后桌面图标为蓝色上衣样式）：界面简洁、专为 Just My Socks 定制，并且新版已升级 Xray 内核原生支持 <strong>VLESS/Reality</strong> 协议。
+        </p>
+        <p data-lang="en">
+          On <strong>Windows, macOS, or iPhone/iPad</strong>, the simplest option is Just My Socks's official companion app <strong>Jamjams</strong>. It is built specifically for Just My Socks subscriptions and includes Xray-backed <strong>VLESS/Reality</strong> support out of the box.
+        </p>
+
+        <figure class="shot-figure">
+          <img src="../assets/images/client-01-jamjams.jpg" alt="Jamjams 官方下载页实拍标注：Windows / macOS / iOS 平台切换与安装包按钮" loading="lazy" width="1024" height="640">
+          <figcaption class="shot-caption">
+            <span data-lang="zh">图 1：Jamjams 官网（jamjamsapp.com）下载页实拍标注——顶部切换系统，Windows 新手优先下 Installer 安装版。</span>
+            <span data-lang="en">Fig. 1: Official Jamjams download page (jamjamsapp.com) — pick your OS at the top; Windows beginners should choose Installer.</span>
+          </figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span data-lang="zh">设备系统</span><span data-lang="en">Platform</span></th>
+                <th><span data-lang="zh">首选客户端</span><span data-lang="en">Recommended App</span></th>
+                <th><span data-lang="zh">系统要求 / 备选方案</span><span data-lang="en">Requirements / Alternatives</span></th>
+                <th><span data-lang="zh">对应后台订阅</span><span data-lang="en">Subscription Type</span></th>
+                <th><span data-lang="zh">官方下载入口</span><span data-lang="en">Official Link</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-featured">
+                <td><strong>Windows</strong></td>
+                <td>
+                  <strong>Jamjams</strong>
+                  <span class="badge-pick" data-lang="zh">官方首选</span>
+                  <span class="badge-pick" data-lang="en">Official</span>
+                </td>
+                <td>
+                  <span data-lang="zh">Win 10 及以上；备选：<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases" target="_blank" rel="noopener">Clash Verge Rev</a> / <a href="https://github.com/2dust/v2rayN/releases" target="_blank" rel="noopener">v2rayN</a></span>
+                  <span data-lang="en">Win 10+; Alt: <a href="https://github.com/clash-verge-rev/clash-verge-rev/releases" target="_blank" rel="noopener">Clash Verge Rev</a> / <a href="https://github.com/2dust/v2rayN/releases" target="_blank" rel="noopener">v2rayN</a></span>
+                </td>
+                <td><span data-lang="zh">标准订阅（Clash 系用 YAML）</span><span data-lang="en">Standard (YAML for Clash)</span></td>
+                <td>
+                  <a class="btn btn-primary btn-sm" href="https://jamjamsapp.com/windows.html" target="_blank" rel="noopener">
+                    <span data-lang="zh">官网下载 ↗</span>
+                    <span data-lang="en">Download ↗</span>
+                  </a>
+                </td>
+              </tr>
+              <tr class="row-featured">
+                <td><strong>macOS</strong></td>
+                <td>
+                  <strong>Jamjams</strong>
+                  <span class="badge-pick" data-lang="zh">官方首选</span>
+                  <span class="badge-pick" data-lang="en">Official</span>
+                </td>
+                <td>
+                  <span data-lang="zh">macOS 13.0+（M 芯片 / Intel 通用）；备选：<a href="https://github.com/clash-verge-rev/clash-verge-rev/releases" target="_blank" rel="noopener">Clash Verge Rev</a></span>
+                  <span data-lang="en">macOS 13.0+ (Apple Silicon &amp; Intel); Alt: <a href="https://github.com/clash-verge-rev/clash-verge-rev/releases" target="_blank" rel="noopener">Clash Verge Rev</a></span>
+                </td>
+                <td><span data-lang="zh">标准订阅 / 官网 .dmg 直装</span><span data-lang="en">Standard / Direct .dmg</span></td>
+                <td>
+                  <a class="btn btn-primary btn-sm" href="https://jamjamsapp.com/macos.html" target="_blank" rel="noopener">
+                    <span data-lang="zh">官网下载 ↗</span>
+                    <span data-lang="en">Download ↗</span>
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>iPhone / iPad (iOS)</strong></td>
+                <td>
+                  <strong>Jamjams</strong>
+                  <span class="badge-pick badge-teal" data-lang="zh">App Store</span>
+                  <span class="badge-pick badge-teal" data-lang="en">App Store</span>
+                </td>
+                <td>
+                  <span data-lang="zh">iOS 16.0+，需非国区 Apple ID 下载；备选：Shadowrocket（正版付费）</span>
+                  <span data-lang="en">iOS 16.0+ (requires non-mainland Apple ID); Alt: Shadowrocket</span>
+                </td>
+                <td><span data-lang="zh">标准订阅 / 扫码导入</span><span data-lang="en">Standard / QR Scan</span></td>
+                <td>
+                  <a class="btn btn-secondary btn-sm" href="https://apps.apple.com/us/app/jamjams/id6477182037" target="_blank" rel="noopener">
+                    <span data-lang="zh">App Store ↗</span>
+                    <span data-lang="en">App Store ↗</span>
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Android 安卓</strong></td>
+                <td>
+                  <strong>v2rayNG</strong>
+                  <span class="badge-pick badge-warn" data-lang="zh">安卓主力</span>
+                  <span class="badge-pick badge-warn" data-lang="en">Android Pick</span>
+                </td>
+                <td>
+                  <span data-lang="zh">Jamjams 暂无安卓版，安卓请直接用开源 v2rayNG（下 <code>arm64-v8a.apk</code>）</span>
+                  <span data-lang="en">No Android Jamjams build yet; install open-source v2rayNG (<code>arm64-v8a.apk</code>)</span>
+                </td>
+                <td><span data-lang="zh">标准订阅</span><span data-lang="en">Standard Sub</span></td>
+                <td>
+                  <a class="btn btn-secondary btn-sm" href="https://github.com/2dust/v2rayNG/releases" target="_blank" rel="noopener">
+                    <span data-lang="zh">GitHub 下载 ↗</span>
+                    <span data-lang="en">GitHub ↗</span>
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title" data-lang="zh">下载安全提醒（务必认准官方渠道）</div>
+          <div class="callout-title" data-lang="en">Download Safety Note</div>
+          <p data-lang="zh">
+            请务必只从官方站点 <code>jamjamsapp.com</code>、Apple 官方 App Store 或上表对应的 GitHub 官方 Releases 页面获取安装包，<strong>切勿在搜索引擎随便下载来历不明的“搬瓦工破解版 / 第三方整合包”</strong>，避免账号订阅泄露或夹带恶意程序。
+          </p>
+          <p data-lang="en">
+            Only download installers directly from <code>jamjamsapp.com</code>, the Apple App Store, or official GitHub Releases pages listed above—never run unofficial repacks from random search results.
+          </p>
+        </div>
+
         <h2 id="find-credentials">
-          <span data-lang="zh">一、付款后在哪里找订阅链接？（实拍红框标注）</span>
-          <span data-lang="en">1. Where to Find Your Subscription Link (Annotated Portal Screenshots)</span>
+          <span data-lang="zh">二、付款后在哪里找订阅链接并导入？（实拍红框标注）</span>
+          <span data-lang="en">2. Where to Find &amp; Import Your Subscription Link (Annotated Screenshots)</span>
         </h2>
 
         <div class="step-grid">
@@ -106,8 +229,8 @@
               <figure class="shot-figure">
                 <img src="../assets/images/portal-01-services.jpg" alt="Just My Socks 我的服务页面实拍标注：定位顶部服务菜单与绿色可用套餐行" loading="lazy" width="1024" height="658">
                 <figcaption class="shot-caption">
-                  <span data-lang="zh">图 1：在「我的产品 &amp; 服务」页点开绿色「可用 / Active」套餐行（个人服务编号已脱敏处理）。</span>
-                  <span data-lang="en">Fig. 1: Open the green Active service row under My Services (service IDs masked for privacy).</span>
+                  <span data-lang="zh">图 2：在「我的产品 &amp; 服务」页点开绿色「可用 / Active」套餐行（个人服务编号已脱敏处理）。</span>
+                  <span data-lang="en">Fig. 2: Open the green Active service row under My Services (service IDs masked for privacy).</span>
                 </figcaption>
               </figure>
             </div>
@@ -127,8 +250,8 @@
               <figure class="shot-figure">
                 <img src="../assets/images/portal-02-overview.jpg" alt="Just My Socks 服务详情页实拍标注：订阅标签、VLESS/Reality 提示与流量进度条" loading="lazy" width="1024" height="680">
                 <figcaption class="shot-caption">
-                  <span data-lang="zh">图 2：点击「订阅」标签获取一键链接；留意黄色框内 VLESS/Reality 协议提醒与月流量重置日期。</span>
-                  <span data-lang="en">Fig. 2: Click the Subscription tab, note the VLESS/Reality client requirement, and monitor monthly traffic here.</span>
+                  <span data-lang="zh">图 3：点击「订阅」标签获取一键链接；留意黄色框内 VLESS/Reality 协议提醒与月流量重置日期。</span>
+                  <span data-lang="en">Fig. 3: Click the Subscription tab, note the VLESS/Reality client requirement, and monitor monthly traffic here.</span>
                 </figcaption>
               </figure>
             </div>
@@ -141,19 +264,19 @@
               <h3 data-lang="en">Copy the Matching Standard or Mihomo / Clash.Meta YAML Link</h3>
               <p data-lang="zh">
                 进入「应用订阅」页后，后台已按客户端类型分好两类链接（主链接如拉取失败可换用下方的<strong>备用镜像链接</strong>）：
-                <br>• <strong>标准订阅</strong>：适用于 v2rayN、Shadowrocket、Hiddify、Sing-box 等常规客户端；
+                <br>• <strong>标准订阅</strong>：适用于官方 <strong>Jamjams</strong>、v2rayN、v2rayNG、Shadowrocket 等常规客户端；
                 <br>• <strong>Mihomo / Clash.Meta YAML 订阅</strong>（带 <code>&amp;format=clash</code>）：适用于 Clash Verge Rev 等基于 Mihomo 内核的客户端。
               </p>
               <p data-lang="en">
                 On the Subscription tab, click <strong>Copy</strong> on the link matching your client (use the Backup Mirror URL if the primary URL fails to fetch):
-                <br>• <strong>Standard Subscription:</strong> For v2rayN, Shadowrocket, Hiddify, and Sing-box clients;
+                <br>• <strong>Standard Subscription:</strong> For official <strong>Jamjams</strong>, v2rayN, v2rayNG, and Shadowrocket;
                 <br>• <strong>Mihomo / Clash.Meta YAML</strong> (<code>&amp;format=clash</code>): For Clash Verge Rev and Mihomo-based apps.
               </p>
               <figure class="shot-figure">
                 <img src="../assets/images/portal-03-subscription.jpg" alt="Just My Socks 应用订阅页面实拍标注：标准订阅、备用镜像链接与 Clash/Mihomo YAML 订阅" loading="lazy" width="1024" height="661">
                 <figcaption class="shot-caption">
-                  <span data-lang="zh">图 3：按客户端类型点击右侧蓝色「复制」按钮即可一键导入（示例图中专属参数已完全打码）。</span>
-                  <span data-lang="en">Fig. 3: Click Copy beside Standard or Mihomo/Clash YAML subscription (personal tokens fully masked).</span>
+                  <span data-lang="zh">图 4：按客户端类型点击右侧蓝色「复制」按钮即可一键导入（示例图中专属参数已完全打码）。</span>
+                  <span data-lang="en">Fig. 4: Click Copy beside Standard or Mihomo/Clash YAML subscription (personal tokens fully masked).</span>
                 </figcaption>
               </figure>
             </div>
@@ -175,8 +298,8 @@
         </div>
 
         <h2 id="pick-node">
-          <span data-lang="zh">二、LA 套餐里的 s1~s5 / s801 节点怎么挑？</span>
-          <span data-lang="en">2. How to Pick Among s1–s5 &amp; s801 Servers (LA Plans)</span>
+          <span data-lang="zh">三、LA 套餐里的 s1~s5 / s801 节点怎么挑？</span>
+          <span data-lang="en">3. How to Pick Among s1–s5 &amp; s801 Servers (LA Plans)</span>
         </h2>
 
         <p data-lang="zh">
@@ -196,8 +319,8 @@
         </ul>
 
         <h2 id="troubleshooting">
-          <span data-lang="zh">三、5 个高频故障快速排查清单</span>
-          <span data-lang="en">3. Five Quick Troubleshooting Checks</span>
+          <span data-lang="zh">四、5 个高频故障快速排查清单</span>
+          <span data-lang="en">4. Five Quick Troubleshooting Checks</span>
         </h2>
 
         <div class="faq-list">
@@ -317,9 +440,10 @@
           <span data-lang="en">On This Page</span>
         </div>
         <ul class="toc-list">
-          <li><a href="#find-credentials"><span data-lang="zh">一、获取订阅与导入</span><span data-lang="en">1. Credentials &amp; Import</span></a></li>
-          <li><a href="#pick-node"><span data-lang="zh">二、s1~s5 线路挑选</span><span data-lang="en">2. Choosing Nodes</span></a></li>
-          <li><a href="#troubleshooting"><span data-lang="zh">三、5 项故障排查</span><span data-lang="en">3. Troubleshooting</span></a></li>
+          <li><a href="#download-apps"><span data-lang="zh">一、客户端与 Jamjams 下载</span><span data-lang="en">1. App Downloads</span></a></li>
+          <li><a href="#find-credentials"><span data-lang="zh">二、后台获取订阅与导入</span><span data-lang="en">2. Credentials &amp; Import</span></a></li>
+          <li><a href="#pick-node"><span data-lang="zh">三、s1~s5 线路挑选</span><span data-lang="en">3. Choosing Nodes</span></a></li>
+          <li><a href="#troubleshooting"><span data-lang="zh">四、5 项故障排查</span><span data-lang="en">4. Troubleshooting</span></a></li>
         </ul>
       </aside>
     </div>
